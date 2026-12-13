@@ -1,0 +1,434 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Jan Baars · Composer, producer, songwriter</title>
+<meta name="claude:search" content="Personal portfolio site of a composer, producer and songwriter. Full-screen photo panels with a soft moving grain filter showcase theatre work, K-pop and TV songs, and education projects, with small tiles for older work. Studio-style one-pager with a big name in a cut-out corner, lavender ground and yellow accents.">
+<meta name="description" content="Jan Baars makes music for theatre with Gavin-Viano, writes songs for TWICE and NCT 127, and works on music education.">
+<link rel="canonical" href="https://janbaars.com/">
+<meta name="theme-color" content="#ccc6d4">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://janbaars.com/">
+<meta property="og:title" content="Jan Baars">
+<meta property="og:description" content="Theatre, songs and music education.">
+<meta property="og:image" content="https://janbaars.com/assets/img/og.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="assets/img/apple-touch-icon.png">
+<link rel="preload" href="assets/fonts/manrope-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+
+<!-- shared film-grain filter -->
+<svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false">
+  <filter id="grain"><feTurbulence type="fractalNoise" baseFrequency="0.9" numOctaves="2" stitchTiles="stitch"/><feColorMatrix type="saturate" values="0"/></filter>
+</svg>
+
+<header class="site-header">
+  <div class="wrap">
+    <a class="brand" href="#top">Jan Baars</a>
+    <nav class="site-nav" aria-label="Main">
+      <a href="#theatre">Theatre</a>
+      <a href="#songs">Songs</a>
+      <a href="#education">Education</a>
+      <a href="#contact">Let's talk</a>
+    </nav>
+    <button class="menu-btn" type="button" aria-label="Menu" aria-expanded="false" aria-controls="menu">
+      <svg width="26" height="26" viewBox="0 0 26 26" aria-hidden="true"><path d="M13 1v24M1 13h24" stroke="currentColor" stroke-width="1.2" fill="none"/></svg>
+    </button>
+  </div>
+</header>
+
+<nav class="menu-overlay" id="menu" aria-label="Menu">
+  <a href="#theatre">Theatre</a>
+  <a href="#songs">Songs</a>
+  <a href="#education">Education</a>
+  <a href="#contact">Let's talk</a>
+</nav>
+
+<main id="main">
+
+  <!-- HERO -->
+  <section class="panel panel--hero" id="top" style="--panel-bg:#6b3a2a">
+    <picture>
+      <source media="(max-width: 700px)" srcset="assets/img/hero-house-m.jpg" width="768" height="1152">
+      <img class="lofi lofi--alt" src="assets/img/hero-house.jpg" alt="" width="1920" height="1080" fetchpriority="high" decoding="async">
+    </picture>
+    <svg class="grain" aria-hidden="true" focusable="false"><rect width="100%" height="100%" filter="url(#grain)"/></svg>
+    <div class="vignette" aria-hidden="true"></div>
+    <div class="notch">
+      <h1>Jan Baars</h1>
+      <p class="mono">Composer · Producer · Songwriter · Teacher</p>
+    </div>
+  </section>
+
+  <!-- 1. THEATRE -->
+  <div class="wrap section-head">
+    <h2 id="theatre">Theatre</h2>
+    <p class="mono">With Gavin-Viano · four pieces</p>
+  </div>
+
+  <section class="panel panel--ygf" id="yes-girl" style="--panel-bg:#3b2f3f" aria-labelledby="t-yes-girl">
+    <img class="lofi" src="assets/img/yes-girl-key.jpg" alt="" width="1280" height="1600" loading="lazy" decoding="async">
+    <div class="ygg-scan" aria-hidden="true"></div>
+    <svg class="grain" aria-hidden="true" focusable="false"><rect width="100%" height="100%" filter="url(#grain)"/></svg>
+    <div class="vignette" aria-hidden="true"></div>
+    <div class="corners" aria-hidden="true"><i></i><i></i><i></i><i></i></div>
+    <p class="credit mono">Key art · Yes-Girl</p>
+
+    <!-- footage frame: sharp 16:10 reel, info slides in on click -->
+    <div class="ygf" data-ygf>
+      <div class="ygf-head">
+        <p class="ygf-meta mono"><span class="ygf-tc">00:00:00</span> <span>Rehearsals &amp; shows</span></p>
+        <button class="ygf-more mono" type="button" aria-controls="ygf-info" aria-expanded="false">More info <span aria-hidden="true">+</span></button>
+      </div>
+      <div class="ygf-frame">
+        <video class="ygf-v" muted loop playsinline preload="none" poster="assets/yg/reel.jpg" data-src="assets/yg/reel.mp4" aria-hidden="true"></video>
+        <canvas class="ygf-px" aria-hidden="true"></canvas>
+        <button class="ygf-hit" type="button" aria-expanded="false" aria-controls="ygf-info" aria-label="More about Yes-Girl"></button>
+        <span class="ygf-go mono" aria-hidden="true">Info +</span>
+        <div class="ygf-info" id="ygf-info" role="region" aria-label="About Yes-Girl" inert>
+          <div class="ygf-ibar">
+            <div class="ygf-tabs" role="tablist" aria-label="Yes-Girl">
+              <span class="ygf-ind" aria-hidden="true"></span>
+              <button class="ygf-tab mono" role="tab" id="ygf-t1" aria-controls="ygf-p1" aria-selected="true">About</button>
+              <button class="ygf-tab mono" role="tab" id="ygf-t2" aria-controls="ygf-p2" aria-selected="false" tabindex="-1">Credits</button>
+              <button class="ygf-tab mono" role="tab" id="ygf-t3" aria-controls="ygf-p3" aria-selected="false" tabindex="-1">Music</button>
+            </div>
+            <button class="ygf-x" type="button" aria-label="Close info"><span aria-hidden="true">×</span></button>
+          </div>
+          <div class="ygf-views">
+            <div class="ygf-view is-on" role="tabpanel" id="ygf-p1" aria-labelledby="ygf-t1" tabindex="0">
+              <p class="ygf-lead">Eclectic and infectious music theatre about toxic love.</p>
+              <p class="ygf-text">Gavin-Viano and Congolese performer Hope Landu in a duet about the politics of a toxic relationship. Live electronic strings, heavy beats and a student big band.</p>
+              <p class="ygf-facts mono">30 min · Theaterfestival De Parade · Rotterdam, Amsterdam, Utrecht</p>
+            </div>
+            <div class="ygf-view" role="tabpanel" id="ygf-p2" aria-labelledby="ygf-t2" tabindex="0" inert>
+              <dl class="ygf-credits">
+                <div><dt>Director, writer &amp; Boy</dt><dd>Gavin-Viano</dd></div>
+                <div><dt>Girl</dt><dd>Hope Landu, Morena Stuger, Nona Yadira</dd></div>
+                <div><dt>Music production</dt><dd>Donna Lugassy, Jan Baars</dd></div>
+                <div><dt>Electronic strings</dt><dd>Teddy Sicking</dd></div>
+                <div><dt>Horns</dt><dd>Amsterdam Student Big Band</dd></div>
+                <div><dt>Lighting</dt><dd>Wes Broersen</dd></div>
+                <div><dt>Dramaturgy</dt><dd>Yahmani Blackman, Martine Manten</dd></div>
+                <div><dt>Production</dt><dd>Jostha Delima</dd></div>
+                <div><dt>Co-producers</dt><dd>Frascati, De Parade, Wisdom Lanes</dd></div>
+              </dl>
+            </div>
+            <div class="ygf-view" role="tabpanel" id="ygf-p3" aria-labelledby="ygf-t3" tabindex="0" inert>
+              <p class="ygf-lead">Heavy beats under live strings and horns.</p>
+              <p class="ygf-text">Produced with Donna Lugassy. My song for the show is <em>Daffodil</em>; the story behind it is on the show site, next to the soundtrack.</p>
+              <div class="ygf-spot" data-playlist="https://open.spotify.com/track/2XMivi5GP3ope9rrPIHDpt" data-title="Daffodil"></div>
+              <a class="ygf-link mono" href="https://yes-girl.nl">Soundtrack &amp; behind the scenes <span aria-hidden="true">↗</span></a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="ygf-dim" aria-hidden="true"></div>
+
+    <div class="panel-body wrap">
+      <div>
+        <p class="mono">01 · Theatre</p>
+        <h3 class="panel-title" id="t-yes-girl">Yes-Girl</h3>
+        <p class="panel-sub">Gavin-Viano / Frascati Producties · music production</p>
+      </div>
+      <a class="pill" href="https://yes-girl.nl">yes-girl.nl ↗</a>
+    </div>
+  </section>
+
+  <section class="panel panel--ygf" id="apsom" style="--panel-bg:#1a0d0b" aria-labelledby="t-apsom">
+    <img class="lofi" src="assets/img/apsom-bg.jpg" alt="" width="2400" height="1600" loading="lazy" decoding="async">
+    <div class="ygg-scan" aria-hidden="true"></div>
+    <svg class="grain" aria-hidden="true" focusable="false"><rect width="100%" height="100%" filter="url(#grain)"/></svg>
+    <div class="vignette" aria-hidden="true"></div>
+    <div class="corners" aria-hidden="true"><i></i><i></i><i></i><i></i></div>
+    <p class="credit mono">Photo · Bart Grietens</p>
+
+    <div class="ygf" data-ygf>
+      <div class="ygf-head">
+        <p class="ygf-meta mono"><span class="ygf-tc">00:00:00</span> <span>Trailer &amp; teaser · HNT</span></p>
+        <button class="ygf-more mono" type="button" aria-controls="ap-info" aria-expanded="false">More info <span aria-hidden="true">+</span></button>
+      </div>
+      <div class="ygf-frame">
+        <video class="ygf-v" muted loop playsinline preload="none" poster="assets/apsom/reel.jpg" data-src="assets/apsom/reel.mp4" aria-hidden="true"></video>
+        <canvas class="ygf-px" aria-hidden="true"></canvas>
+        <button class="ygf-hit" type="button" aria-expanded="false" aria-controls="ap-info" aria-label="More about A plastic state of mind"></button>
+        <span class="ygf-go mono" aria-hidden="true">Info +</span>
+        <div class="ygf-info" id="ap-info" role="region" aria-label="About A plastic state of mind" inert>
+          <div class="ygf-ibar">
+            <div class="ygf-tabs" role="tablist" aria-label="A plastic state of mind">
+              <span class="ygf-ind" aria-hidden="true"></span>
+              <button class="ygf-tab mono" role="tab" id="ap-t1" aria-controls="ap-p1" aria-selected="true">About</button>
+              <button class="ygf-tab mono" role="tab" id="ap-t2" aria-controls="ap-p2" aria-selected="false" tabindex="-1">Credits</button>
+              <button class="ygf-tab mono" role="tab" id="ap-t3" aria-controls="ap-p3" aria-selected="false" tabindex="-1">Music</button>
+            </div>
+            <button class="ygf-x" type="button" aria-label="Close info"><span aria-hidden="true">×</span></button>
+          </div>
+          <div class="ygf-views">
+            <div class="ygf-view is-on" role="tabpanel" id="ap-p1" aria-labelledby="ap-t1" tabindex="0">
+              <p class="ygf-lead">A musical ode to women and the power of sisterhood.</p>
+              <p class="ygf-text">Four young women held captive by a rebel commander during the Second Liberian Civil War. Gavin-Viano's own translation of <em>Eclipsed</em> by Danai Gurira, with an all-female cast.</p>
+              <p class="ygf-facts mono">Het Nationale Theater · HNTjong · on tour</p>
+            </div>
+            <div class="ygf-view" role="tabpanel" id="ap-p2" aria-labelledby="ap-t2" tabindex="0" inert>
+              <dl class="ygf-credits">
+                <div><dt>After</dt><dd><em>Eclipsed</em> by Danai Gurira</dd></div>
+                <div><dt>Translation &amp; direction</dt><dd>Gavin-Viano</dd></div>
+                <div><dt>Cast</dt><dd>Kimberley Agyarko, Nyassa Alberta, Shanaya Dap, Femi van Elshuis, Alix Konadu</dd></div>
+                <div><dt>Swing</dt><dd>Awa Ndiaye</dd></div>
+                <div><dt>Music</dt><dd>Jan Baars, Donna Lugassy</dd></div>
+                <div><dt>Scenography</dt><dd>Wael Qadriyeh</dd></div>
+                <div><dt>Lighting</dt><dd>Wes Broersen</dd></div>
+                <div><dt>Costumes</dt><dd>Fana Richters aka AiRich, Iris Elstrodt</dd></div>
+                <div><dt>Dramaturgy</dt><dd>Clarice Gargard, Danielle Wagenaar</dd></div>
+                <div><dt>Photography</dt><dd>Bart Grietens</dd></div>
+              </dl>
+            </div>
+            <div class="ygf-view" role="tabpanel" id="ap-p3" aria-labelledby="ap-t3" tabindex="0" inert>
+              <p class="ygf-facts mono">Spotify</p>
+              <div class="ygf-spot" data-playlist="" data-title="A Plastic State of Mind"><span class="ygf-spot-empty mono">Playlist · link volgt</span></div>
+              <p class="ygf-facts mono">Behind the scenes</p>
+              <ul class="ygf-bts mono">
+                <li>Foto's repetitie · volgt</li>
+                <li>Video's · volgt</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="ygf-dim" aria-hidden="true"></div>
+
+    <div class="panel-body wrap">
+      <div>
+        <p class="mono">02 · Theatre</p>
+        <h3 class="panel-title" id="t-apsom">A plastic state of mind</h3>
+        <p class="panel-sub">Gavin-Viano / Het Nationale Theater · music</p>
+      </div>
+      <a class="pill" href="https://www.hnt.nl/nl/voorstellingen/a-plastic-state-of-mind-sv3v">hnt.nl ↗</a>
+    </div>
+  </section>
+
+  <section class="panel panel--ygf" id="sjenk" style="--panel-bg:#120e22" aria-labelledby="t-sjenk">
+    <img class="lofi" src="assets/img/sjenk-bg.jpg" alt="" width="2400" height="1600" loading="lazy" decoding="async">
+    <div class="ygg-scan" aria-hidden="true"></div>
+    <svg class="grain" aria-hidden="true" focusable="false"><rect width="100%" height="100%" filter="url(#grain)"/></svg>
+    <div class="vignette" aria-hidden="true"></div>
+    <div class="corners" aria-hidden="true"><i></i><i></i><i></i><i></i></div>
+    <p class="credit mono">Scene photo · Theater Utrecht × DOX</p>
+
+    <div class="ygf" data-ygf>
+      <div class="ygf-head">
+        <p class="ygf-meta mono"><span class="ygf-tc">00:00:00</span> <span>Teaser · Theater Utrecht</span></p>
+        <button class="ygf-more mono" type="button" aria-controls="sj-info" aria-expanded="false">More info <span aria-hidden="true">+</span></button>
+      </div>
+      <div class="ygf-frame">
+        <video class="ygf-v" muted loop playsinline preload="none" poster="assets/sjenk/reel.jpg" data-src="assets/sjenk/reel.mp4" aria-hidden="true"></video>
+        <canvas class="ygf-px" aria-hidden="true"></canvas>
+        <button class="ygf-hit" type="button" aria-expanded="false" aria-controls="sj-info" aria-label="More about Sjenk"></button>
+        <span class="ygf-go mono" aria-hidden="true">Info +</span>
+        <div class="ygf-info" id="sj-info" role="region" aria-label="About Sjenk" inert>
+          <div class="ygf-ibar">
+            <div class="ygf-tabs" role="tablist" aria-label="Sjenk">
+              <span class="ygf-ind" aria-hidden="true"></span>
+              <button class="ygf-tab mono" role="tab" id="sj-t1" aria-controls="sj-p1" aria-selected="true">About</button>
+              <button class="ygf-tab mono" role="tab" id="sj-t2" aria-controls="sj-p2" aria-selected="false" tabindex="-1">Credits</button>
+              <button class="ygf-tab mono" role="tab" id="sj-t3" aria-controls="sj-p3" aria-selected="false" tabindex="-1">Music</button>
+            </div>
+            <button class="ygf-x" type="button" aria-label="Close info"><span aria-hidden="true">×</span></button>
+          </div>
+          <div class="ygf-views">
+            <div class="ygf-view is-on" role="tabpanel" id="sj-p1" aria-labelledby="sj-t1" tabindex="0">
+              <p class="ygf-lead">A hip-hop opera about group pressure, drill rap and identity.</p>
+              <p class="ygf-text">Three schoolmates dream of a breakthrough. While shooting a drill video, the shoot spirals out of hand. An explosion of music and sharp lyrics takes over the theatre.</p>
+              <p class="ygf-facts mono">Theater Utrecht × DOX</p>
+            </div>
+            <div class="ygf-view" role="tabpanel" id="sj-p2" aria-labelledby="sj-t2" tabindex="0" inert>
+              <dl class="ygf-credits">
+                <div><dt>Text, direction &amp; songwriting</dt><dd>Gavin-Viano</dd></div>
+                <div><dt>Co-author</dt><dd>Vera Morina</dd></div>
+                <div><dt>Cast</dt><dd>Kim Aikman, Jilviën Oosterwolde, Juan Zyad</dd></div>
+                <div><dt>Music</dt><dd>Jan Baars, Marijn Nikerk</dd></div>
+                <div><dt>Coaching</dt><dd>Anne Maike Mertens</dd></div>
+                <div><dt>Dramaturgy</dt><dd>Maarten van Hinte (RIGHTABOUTNOW INC.)</dd></div>
+                <div><dt>Scenography</dt><dd>Julian Maiwald, Scott Robin Jun</dd></div>
+                <div><dt>Sound design</dt><dd>Bauke Moerman</dd></div>
+                <div><dt>Video design</dt><dd>Hendrik Walther</dd></div>
+                <div><dt>Production</dt><dd>Theater Utrecht, co-produced with DOX</dd></div>
+              </dl>
+            </div>
+            <div class="ygf-view" role="tabpanel" id="sj-p3" aria-labelledby="sj-t3" tabindex="0" inert>
+              <p class="ygf-facts mono">Spotify</p>
+              <div class="ygf-spot" data-playlist="" data-title="Sjenk"><span class="ygf-spot-empty mono">Playlist · link volgt</span></div>
+              <p class="ygf-facts mono">Behind the scenes</p>
+              <ul class="ygf-bts mono">
+                <li>Foto's repetitie · volgt</li>
+                <li>Video's · volgt</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="ygf-dim" aria-hidden="true"></div>
+
+    <div class="panel-body wrap">
+      <div>
+        <p class="mono">03 · Theatre</p>
+        <h3 class="panel-title" id="t-sjenk">Sjenk</h3>
+        <p class="panel-sub">Gavin-Viano / Theater Utrecht × DOX · music</p>
+      </div>
+    </div>
+  </section>
+
+  <div class="wrap tiles">
+    <article class="tile">
+      <span class="tile-media" style="--c:#5c4636"></span>
+      <span class="tile-meta"><span class="tile-title">A Melody for Grownups</span><span class="mono">Boulevard</span></span>
+    </article>
+    <article class="tile">
+      <span class="tile-media" style="--c:#3a1512"></span>
+      <span class="tile-meta"><span class="tile-title">Arm met een dure smaak</span><span class="mono">HNTjong</span></span>
+    </article>
+  </div>
+
+  <!-- 2. SONGS -->
+  <div class="wrap section-head">
+    <h2 id="songs">Songs</h2>
+    <p class="mono">K-pop · J-pop · Sync</p>
+  </div>
+
+  <section class="panel" id="breakthrough" style="--panel-bg:#3a1512" aria-labelledby="t-breakthrough">
+    <img class="lofi" src="assets/img/breakthrough.jpg" alt="" width="480" height="270" loading="lazy" decoding="async">
+    <svg class="grain" aria-hidden="true" focusable="false"><rect width="100%" height="100%" filter="url(#grain)"/></svg>
+    <div class="vignette" aria-hidden="true"></div>
+    <div class="corners" aria-hidden="true"><i></i><i></i><i></i><i></i></div>
+    <p class="todo">[YOUR PHOTO · studio session]</p>
+    <div class="panel-body wrap">
+      <div>
+        <p class="mono">04 · Song</p>
+        <h3 class="panel-title" id="t-breakthrough">Breakthrough</h3>
+        <p class="panel-sub">TWICE · written &amp; produced w/ Rajan Muse, Ronnie Icon</p>
+      </div>
+      <a class="pill" href="https://open.spotify.com/track/4270Icl47bsR6qAfSfpqP4">Listen ↗</a>
+    </div>
+  </section>
+
+  <section class="panel" id="kitchen-beat" style="--panel-bg:#1f2a33" aria-labelledby="t-kitchen-beat">
+    <img class="lofi" src="assets/img/kitchen-beat.jpg" alt="" width="480" height="270" loading="lazy" decoding="async">
+    <svg class="grain" aria-hidden="true" focusable="false"><rect width="100%" height="100%" filter="url(#grain)"/></svg>
+    <div class="vignette" aria-hidden="true"></div>
+    <div class="corners" aria-hidden="true"><i></i><i></i><i></i><i></i></div>
+    <p class="todo">[YOUR PHOTO · writing room at night]</p>
+    <div class="panel-body wrap">
+      <div>
+        <p class="mono">05 · Song</p>
+        <h3 class="panel-title" id="t-kitchen-beat">Kitchen Beat</h3>
+        <p class="panel-sub">NCT 127 · written &amp; produced w/ Rajan Muse, Ronnie Icon</p>
+      </div>
+      <a class="pill" href="https://open.spotify.com/track/5WKdSPnqo0EiYZideAlDQ1">Listen ↗</a>
+    </div>
+  </section>
+
+  <div class="wrap strip">
+    <p class="mono">Also written for</p>
+    <p>TREASURE, NMIXX, Kang Daniel, GWSN, Kis-My-Ft2, King &amp; Prince</p>
+  </div>
+
+  <div class="wrap tiles tiles--5">
+    <article class="tile">
+      <span class="tile-media" style="--c:#8a6a4f"></span>
+      <span class="tile-meta"><span class="tile-title">MMM</span><span class="mono">TREASURE</span></span>
+    </article>
+    <article class="tile">
+      <span class="tile-media" style="--c:#2f3b2e"></span>
+      <span class="tile-meta"><span class="tile-title">O.O</span><span class="mono">NMIXX</span></span>
+    </article>
+    <article class="tile">
+      <span class="tile-media" style="--c:#b88f6a"></span>
+      <span class="tile-meta"><span class="tile-title">Boy Magia</span><span class="mono">Vanderpump Rules</span></span>
+    </article>
+    <article class="tile">
+      <span class="tile-media" style="--c:#3b2f3f"></span>
+      <span class="tile-meta"><span class="tile-title">Next Mistake</span><span class="mono">Good Trouble</span></span>
+    </article>
+    <article class="tile">
+      <span class="tile-media" style="--c:#1f2a33"></span>
+      <span class="tile-meta"><span class="tile-title">Down In The Darkness</span><span class="mono">Kiss Kiss</span></span>
+    </article>
+  </div>
+
+  <!-- 3. EDUCATION -->
+  <div class="wrap section-head">
+    <h2 id="education">Education</h2>
+    <p class="mono">Music education · AI</p>
+  </div>
+
+  <section class="panel" id="ervarenofkunnen" style="--panel-bg:#5c4636" aria-labelledby="t-eok">
+    <img class="lofi" src="assets/img/ervarenofkunnen.jpg" alt="" width="480" height="270" loading="lazy" decoding="async">
+    <svg class="grain" aria-hidden="true" focusable="false"><rect width="100%" height="100%" filter="url(#grain)"/></svg>
+    <div class="vignette" aria-hidden="true"></div>
+    <div class="corners" aria-hidden="true"><i></i><i></i><i></i><i></i></div>
+    <p class="todo">[YOUR PHOTO · classroom]</p>
+    <div class="panel-body wrap">
+      <div>
+        <p class="mono">06 · Website</p>
+        <h3 class="panel-title" id="t-eok">Ervaren of kunnen?</h3>
+        <p class="panel-sub">Music in the new exam programme · with Saul de Caluwé</p>
+      </div>
+      <a class="pill pill--yellow" href="https://ervarenofkunnen.nl">ervarenofkunnen.nl ↗</a>
+    </div>
+  </section>
+
+  <div class="wrap tiles">
+    <a class="tile" href="https://huggingface.co/spaces/IndyOak/DoorzoekOnbehaardeApen">
+      <span class="tile-media" style="--c:#9b93a6"></span>
+      <span class="tile-meta"><span class="tile-title">Wat was dat ook alweer?</span><span class="mono">Demo ↗</span></span>
+    </a>
+    <article class="tile">
+      <span class="tile-media" style="--c:#e6e1ea"></span>
+      <span class="tile-meta"><span class="tile-title">Open letter</span></span>
+    </article>
+    <article class="tile">
+      <span class="tile-media" style="--c:#5c4636"></span>
+      <span class="tile-meta"><span class="tile-title">Boze Geesten</span><span class="mono">Podcast</span></span>
+    </article>
+    <article class="tile">
+      <span class="tile-media" style="--c:#2f3b2e"></span>
+      <span class="tile-meta"><span class="tile-title">NOLAI</span><span class="mono">Teacher in residence</span></span>
+    </article>
+  </div>
+
+</main>
+
+<div class="bigname" aria-hidden="true">BAARS</div>
+
+<footer class="contact" id="contact">
+  <div class="wrap">
+    <div class="contact-cta">
+      <p class="mono">Theatre · Co-writes · Licensing</p>
+      <a class="pill pill--dark" href="mailto:baars.jan@gmail.com">baars.jan@gmail.com</a>
+    </div>
+    <div class="divider"><span>Jan Baars · NL</span></div>
+    <nav class="foot-nav" aria-label="Sections">
+      <a href="#theatre">Theatre</a><a href="#songs">Songs</a><a href="#education">Education</a>
+    </nav>
+    <div class="socials">
+      <a href="https://instagram.com/janbaarsmusic">Instagram</a>
+      <a href="https://open.spotify.com/artist/2ClpVKmCEZejAZ0g0AAvmX">Spotify</a>
+    </div>
+    <div class="legal mono">
+      <span>© Jan Baars</span>
+      <a href="#top">Back to top ↑</a>
+    </div>
+  </div>
+</footer>
+
+<script src="assets/js/main.js" defer></script>
+</body>
+</html>
