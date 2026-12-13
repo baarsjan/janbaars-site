@@ -173,35 +173,43 @@
   });
 })();
 
-/* Spotify slot: custom-framed poster, loads the dark embed on click */
+/* Spotify slot: custom frame around the real dark embed. The embed loads as soon as
+   the slot is near the viewport, so the first click on its own play button starts the music. */
 (function () {
   document.querySelectorAll(".ygf-spot[data-playlist]").forEach(function (box) {
     var m = (box.getAttribute("data-playlist") || "").match(/open\.spotify\.com\/(?:intl-[a-z]+\/)?(playlist|album|track|artist)\/([A-Za-z0-9]+)/);
     if (!m) return;
     var title = box.getAttribute("data-title") || "Playlist";
     var kind = m[1] === "playlist" ? "Playlist" : m[1].charAt(0).toUpperCase() + m[1].slice(1);
+    var panel = box.closest(".panel");
+    var link = "https://open.spotify.com/" + m[1] + "/" + m[2];
     box.innerHTML = "";
-    var b = document.createElement("button");
-    b.type = "button"; b.className = "ygf-spot-poster mono";
-    b.setAttribute("aria-label", "Load Spotify player: " + title);
-    b.innerHTML = '<span class="ygf-spot-play" aria-hidden="true"></span><span class="ygf-spot-txt"><small>' + kind + ' \u00B7 Spotify</small><b></b></span>';
-    b.querySelector("b").textContent = title;
+    var ph = document.createElement("div");
+    ph.className = "ygf-spot-poster mono";
+    ph.innerHTML = '<span class="ygf-spot-play" aria-hidden="true"></span><span class="ygf-spot-txt"><small></small><b></b></span>';
+    ph.querySelector("small").textContent = kind + " \u00B7 Spotify";
+    ph.querySelector("b").textContent = title;
     var a = document.createElement("a");
     a.className = "ygf-spot-open mono"; a.target = "_blank"; a.rel = "noopener";
-    a.href = "https://open.spotify.com/" + m[1] + "/" + m[2]; a.textContent = "Open in Spotify \u2197";
-    box.appendChild(b); box.appendChild(a);
+    a.href = link; a.textContent = "Open in Spotify \u2197";
     var note = document.createElement("span");
     note.className = "ygf-spot-note mono"; note.hidden = true;
     note.textContent = "Speler laadt hier niet \u00B7 open in Spotify";
-    box.appendChild(note);
-    b.addEventListener("click", function () {
-      var panel = box.closest(".panel"), heard = false, f = document.createElement("iframe");
-      note.hidden = true;
+    box.appendChild(ph); box.appendChild(a); box.appendChild(note);
+
+    var started = false;
+    var start = function () {
+      if (started) return; started = true;
+      var heard = false, f = document.createElement("iframe");
       var onMsg = function (ev) {
         if (ev.source !== f.contentWindow) return;
         heard = true;
         box.classList.add("is-live");
-        if (panel) panel.classList.add("is-music");
+        var d = ev.data;
+        if (typeof d === "string") { try { d = JSON.parse(d); } catch (e) { d = null; } }
+        if (d && d.type === "playback_update" && d.payload && panel) {
+          panel.classList.toggle("is-music", d.payload.isPaused === false);
+        }
       };
       window.addEventListener("message", onMsg);
       f.src = "https://open.spotify.com/embed/" + m[1] + "/" + m[2] + "?utm_source=generator&theme=0";
@@ -211,11 +219,16 @@
       setTimeout(function () {
         if (heard) return;
         window.removeEventListener("message", onMsg);
-        f.remove();
-        box.classList.remove("is-live");
+        f.remove(); box.classList.remove("is-live");
         if (panel) panel.classList.remove("is-music");
         note.hidden = false;
-      }, 7000);
-    });
+      }, 9000);
+    };
+    if ("IntersectionObserver" in window) {
+      var io = new IntersectionObserver(function (es) {
+        if (es.some(function (e) { return e.isIntersecting; })) { io.disconnect(); start(); }
+      }, { rootMargin: "400px" });
+      io.observe(box);
+    } else { start(); }
   });
 })();

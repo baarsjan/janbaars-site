@@ -421,7 +421,7 @@ h1, h2, h3, p { margin: 0; }
  linear-gradient(currentColor,currentColor) 0 100%/8px 1px no-repeat, linear-gradient(currentColor,currentColor) 0 100%/1px 8px no-repeat,
  linear-gradient(currentColor,currentColor) 100% 100%/8px 1px no-repeat, linear-gradient(currentColor,currentColor) 100% 100%/1px 8px no-repeat; opacity:.5; }
 .ygf-spot-empty { position:absolute; inset:0; display:flex; align-items:center; justify-content:center; opacity:.6; }
-.ygf-spot-poster { position:absolute; inset:0; z-index:2; display:flex; align-items:center; gap:18px; width:100%; padding:0 26px; border:0; background:none; color:inherit; font:inherit; letter-spacing:inherit; text-transform:inherit; text-align:left; cursor:pointer; transition:opacity .5s ease; }
+.ygf-spot-poster { position:absolute; inset:0; z-index:2; display:flex; align-items:center; gap:18px; width:100%; padding:0 26px; color:inherit; transition:opacity .5s ease; pointer-events:none; }
 .ygf-spot-play { flex:none; width:56px; height:56px; border-radius:50%; border:1px solid currentColor; display:grid; place-items:center; transition:transform .3s ease, background .3s ease, color .3s ease; }
 .ygf-spot-play::before { content:""; margin-left:4px; border-left:13px solid currentColor; border-top:8px solid transparent; border-bottom:8px solid transparent; }
 .ygf-spot-poster:hover .ygf-spot-play, .ygf-spot-poster:focus-visible .ygf-spot-play { transform:scale(1.08); background:#fff; color:#111; }
