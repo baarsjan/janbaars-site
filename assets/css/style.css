@@ -805,3 +805,43 @@ button.pill { border: 0; font: inherit; cursor: pointer; }
 .ww-tile-hl::after { content: ""; position: absolute; left: 22%; top: -3px; width: 36%; height: 13px; border-radius: 3px; background: #fbe94b; mix-blend-mode: multiply; }
 .ww-tile-hl--b { width: 56%; }
 .ww-tile-hl--b::after { left: 8%; width: 30%; }
+
+/* Wat was dat ook alweer?: the Space's own look (green, black dash, Instrument Sans + Noticia Text) */
+.eok-modal--wwd { --ww-ink: #1a1a1a; --ww-paper: #5ee26c; --ww-hl: #d3f3d5; --ww-dim: rgba(26,26,26,.6); --ww-sans: "Instrument Sans", "Manrope", Arial, sans-serif; --ww-serif: "Noticia Text", Georgia, serif; font-family: var(--ww-serif); }
+.eok-modal--wwd .eok-win { background: #5ee26c; background-image: none; }
+.eok-modal--wwd .eok-bar { background: linear-gradient(#5ee26c 60%, rgba(94,226,108,0)); }
+.eok-modal--wwd .eok-back, .eok-modal--wwd .eok-crumb { font-family: var(--ww-sans); }
+.ww-logo { display: flex; align-items: center; gap: 10px; margin: 0; font: 600 15px var(--ww-sans); }
+.ww-logo i { position: relative; width: 26px; height: 26px; background: #fff; }
+.ww-logo i::before { content: ""; position: absolute; left: 5px; top: 5px; width: 10px; height: 3px; background: #000; }
+.eok-modal--wwd .eok-title { position: relative; margin-top: 26px; padding: 40px 0 0 40px; font: 700 clamp(40px, 7vw, 92px)/.98 var(--ww-sans); text-transform: uppercase; letter-spacing: -0.01em; }
+.eok-modal--wwd .eok-title::before { content: ""; position: absolute; left: 0; top: 0; width: clamp(120px, 16vw, 210px); height: clamp(120px, 16vw, 210px); background: #d3f3d5; z-index: -1; }
+.eok-modal--wwd .eok-title::after { content: ""; position: absolute; left: 40px; top: 20px; width: 48px; height: 12px; background: #000; }
+.eok-modal--wwd .eok-lead { font: 17px/1.6 var(--ww-serif); max-width: 560px; color: var(--ww-ink); }
+.ww-demo { border-radius: 0; background: transparent; box-shadow: none; padding: 0; max-width: 780px; }
+.ww-field { gap: 0; min-height: 76px; padding: 0 0 0 22px; border-radius: 0; background: #fff; font: 500 clamp(16px, 2vw, 21px) var(--ww-sans); }
+.ww-field .ww-typed { flex: 1; min-width: 0; }
+.ww-go { flex: none; width: 76px; height: 76px; margin-left: auto; background: #000; display: grid; place-items: center; color: #fff; }
+.ww-caret { margin-left: 2px; }
+.ww-results li { border-radius: 0; background: #d3f3d5; }
+.ww-lines i { background: rgba(26,26,26,.18); border-radius: 0; }
+.ww-lines b { background: #5ee26c; border-radius: 0; mix-blend-mode: normal; opacity: .9; }
+.ww-play { background: #000; border-radius: 0; }
+.ww-time { color: var(--ww-ink); font-family: var(--ww-sans); }
+.ww-step { border-radius: 0; background: #d3f3d5; box-shadow: none; padding: 26px 28px; }
+.ww-step::before { content: ""; display: block; width: 40px; height: 8px; background: #000; margin-bottom: 12px; }
+.ww-step .mono { color: var(--ww-dim); font-family: var(--ww-sans); }
+.ww-step h3 { font: 700 15px var(--ww-sans); text-transform: uppercase; letter-spacing: .03em; }
+.ww-step p:last-child { font: italic 17px/1.5 var(--ww-serif); color: var(--ww-ink); }
+.ww-note { border-radius: 0; background: #fff; font-family: var(--ww-serif); }
+.eok-modal--wwd .eok-cta { background: #000; color: #fff; border-radius: 0; font-family: var(--ww-sans); }
+.eok-modal--wwd .eok-dates { font-family: var(--ww-sans); color: var(--ww-dim); }
+.ww-tile { background: #5ee26c !important; gap: 12px; }
+.ww-tile-logo { display: flex; align-items: center; gap: 8px; font: 700 11px var(--ww-sans, Arial); text-transform: uppercase; letter-spacing: .02em; }
+.ww-tile-logo i { position: relative; width: 18px; height: 18px; background: #fff; flex: none; }
+.ww-tile-logo i::before { content: ""; position: absolute; left: 3px; top: 3px; width: 7px; height: 2px; background: #000; }
+.ww-tile-field { border-radius: 0; justify-content: space-between; padding: 0 0 0 12px; min-height: 40px; box-shadow: none; }
+.ww-tile-go { flex: none; width: 40px; height: 40px; background: #000; }
+.ww-tile-hl { background: rgba(26,26,26,.18); border-radius: 0; }
+.ww-tile-hl::after { background: #d3f3d5; mix-blend-mode: normal; border-radius: 0; }
+.eok-modal--wwd .eok-kicker.ww-logo { color: var(--ww-ink); letter-spacing: 0; text-transform: none; font: 600 15px var(--ww-sans); }

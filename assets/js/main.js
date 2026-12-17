@@ -614,7 +614,7 @@ Array.prototype.forEach.call(document.querySelectorAll(".yt-bg[data-yt]"), funct
       : base + "&autoplay=1&mute=0&controls=1&start=0";
     if (!frame) {
       frame = document.createElement("iframe");
-      frame.title = "TWICE – Breakthrough (music video)";
+      frame.title = bg.dataset.title || "Music video";
       frame.referrerPolicy = "strict-origin-when-cross-origin";
       frame.allow = "autoplay; encrypted-media; picture-in-picture; fullscreen";
       frame.setAttribute("allowfullscreen", "");
@@ -726,4 +726,17 @@ Array.prototype.forEach.call(document.querySelectorAll("[data-yt-facade]"), func
   }
   new MutationObserver(function () { if (!modal.hidden) timer = setTimeout(run, 900); else clearTimeout(timer); }).observe(modal, { attributes: true, attributeFilter: ["hidden"] });
   document.addEventListener("langchange", function () { if (!modal.hidden) run(); });
+})();
+
+// Wat was dat ook alweer?: load the Space's own fonts only when its page is first opened
+(function () {
+  var t = document.querySelector('[data-explainer="wwd-modal"]'), done = false;
+  if (!t) return;
+  var go = function () {
+    if (done) return; done = true;
+    var l = document.createElement("link"); l.rel = "stylesheet";
+    l.href = "https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400..700&family=Noticia+Text:ital,wght@0,400;0,700;1,400&display=swap";
+    document.head.appendChild(l);
+  };
+  t.addEventListener("pointerenter", go, { once: true }); t.addEventListener("focus", go, { once: true }); t.addEventListener("click", go, { once: true });
 })();
