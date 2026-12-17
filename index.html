@@ -1,11 +1,12 @@
 <!doctype html>
 <html lang="en">
+<!-- Bilingual: English is the base text; data-nl holds the Dutch. main.js swaps them. -->
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Jan Baars · Composer, producer, songwriter</title>
+<title data-nl="Jan Baars · Componist, producer, songwriter">Jan Baars · Composer, producer, songwriter</title>
 <meta name="claude:search" content="Personal portfolio site of a composer, producer and songwriter. Full-screen photo panels with a soft moving grain filter showcase theatre work, K-pop and TV songs, and education projects, with small tiles for older work. Studio-style one-pager with a big name in a cut-out corner, lavender ground and yellow accents.">
-<meta name="description" content="Jan Baars makes music for theatre with Gavin-Viano, writes songs for TWICE and NCT 127, and works on music education.">
+<meta name="description" content="Jan Baars makes music for theatre with Gavin-Viano, writes songs for TWICE and NCT 127, and works on music education." data-nl-content="Jan Baars maakt muziek voor theater met Gavin-Viano, schrijft songs voor TWICE en NCT 127 en werkt aan muziekonderwijs.">
 <link rel="canonical" href="https://janbaars.com/">
 <meta name="theme-color" content="#ccc6d4">
 <meta property="og:type" content="website">
@@ -17,10 +18,11 @@
 <link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml">
 <link rel="apple-touch-icon" href="assets/img/apple-touch-icon.png">
 <link rel="preload" href="assets/fonts/manrope-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="assets/css/style.css?v=3">
+<link rel="stylesheet" href="assets/css/style.css?v=32">
+<script>(function(){try{var q=(location.search.match(/[?&]lang=(nl|en)/)||[])[1],s=null;try{s=localStorage.getItem("jb-lang")}catch(e){}var l=q||s||(/^nl\b/i.test(navigator.language||"")?"nl":"en");if(l==="nl"){var d=document.documentElement;d.lang="nl";d.classList.add("i18n-wait");setTimeout(function(){d.classList.remove("i18n-wait")},2500)}}catch(e){}})();</script>
 </head>
 <body>
-<a class="skip" href="#main">Skip to content</a>
+<a class="skip" href="#main" data-nl="Naar de inhoud">Skip to content</a>
 
 <!-- shared film-grain filter -->
 <svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false">
@@ -31,22 +33,27 @@
   <div class="wrap">
     <a class="brand" href="#top">Jan Baars</a>
     <nav class="site-nav" aria-label="Main">
-      <a href="#theatre">Theatre</a>
+      <a href="#theatre" data-nl="Theater">Theatre</a>
       <a href="#songs">Songs</a>
-      <a href="#education">Education</a>
-      <a href="#contact">Let's talk</a>
+      <a href="#education" data-nl="Onderwijs">Education</a>
+      <a href="#contact" data-nl="Contact">Let's talk</a>
     </nav>
     <button class="menu-btn" type="button" aria-label="Menu" aria-expanded="false" aria-controls="menu">
       <svg width="26" height="26" viewBox="0 0 26 26" aria-hidden="true"><path d="M13 1v24M1 13h24" stroke="currentColor" stroke-width="1.2" fill="none"/></svg>
     </button>
   </div>
 </header>
+<div class="lang-switch mono" role="group" aria-label="Language / Taal">
+  <button type="button" data-set-lang="nl" aria-pressed="false">NL</button>
+  <button type="button" data-set-lang="en" aria-pressed="true">EN</button>
+</div>
+
 
 <nav class="menu-overlay" id="menu" aria-label="Menu">
-  <a href="#theatre">Theatre</a>
+  <a href="#theatre" data-nl="Theater">Theatre</a>
   <a href="#songs">Songs</a>
-  <a href="#education">Education</a>
-  <a href="#contact">Let's talk</a>
+  <a href="#education" data-nl="Onderwijs">Education</a>
+  <a href="#contact" data-nl="Contact">Let's talk</a>
 </nav>
 
 <main id="main">
@@ -61,14 +68,14 @@
     <div class="vignette" aria-hidden="true"></div>
     <div class="notch">
       <h1>Jan Baars</h1>
-      <p class="mono">Composer · Producer · Songwriter · Teacher</p>
+      <p class="mono" data-nl="Componist · Producer · Songwriter · Docent">Composer · Producer · Songwriter · Teacher</p>
     </div>
   </section>
 
   <!-- 1. THEATRE -->
   <div class="wrap section-head">
-    <h2 id="theatre">Theatre</h2>
-    <p class="mono">With Gavin-Viano · four pieces</p>
+    <h2 id="theatre" data-nl="Theater">Theatre</h2>
+    <p class="mono" data-nl="Met Gavin-Viano · vier voorstellingen">With Gavin-Viano · four pieces</p>
   </div>
 
   <section class="panel panel--ygf" id="yes-girl" style="--panel-bg:#3b2f3f" aria-labelledby="t-yes-girl">
@@ -82,48 +89,48 @@
     <!-- footage frame: sharp 16:10 reel, info slides in on click -->
     <div class="ygf" data-ygf>
       <div class="ygf-head">
-        <p class="ygf-meta mono"><span class="ygf-tc">00:00:00</span> <span>Rehearsals &amp; shows</span></p>
-        <button class="ygf-more mono" type="button" aria-controls="ygf-info" aria-expanded="false">More info <span aria-hidden="true">+</span></button>
+        <p class="ygf-meta mono"><span class="ygf-tc">00:00:00</span> <span data-nl="Repetities &amp;amp; voorstellingen">Rehearsals &amp; shows</span></p>
+        <button class="ygf-more mono" type="button" aria-controls="ygf-info" aria-expanded="false" data-nl="Meer info &lt;span aria-hidden=&quot;true&quot;&gt;+&lt;/span&gt;">More info <span aria-hidden="true">+</span></button>
       </div>
       <div class="ygf-frame">
         <video class="ygf-v" muted loop playsinline preload="none" poster="assets/yg/reel.jpg" data-src="assets/yg/reel.mp4" aria-hidden="true"></video>
         <canvas class="ygf-px" aria-hidden="true"></canvas>
-        <button class="ygf-hit" type="button" aria-expanded="false" aria-controls="ygf-info" aria-label="More about Yes-Girl"></button>
+        <button class="ygf-hit" type="button" aria-expanded="false" aria-controls="ygf-info" aria-label="More about Yes-Girl" data-nl-aria-label="Meer over Yes-Girl"></button>
         <span class="ygf-go mono" aria-hidden="true">Info +</span>
-        <div class="ygf-info" id="ygf-info" role="region" aria-label="About Yes-Girl" inert>
+        <div class="ygf-info" id="ygf-info" role="region" aria-label="About Yes-Girl" data-nl-aria-label="Over Yes-Girl" inert>
           <div class="ygf-ibar">
             <div class="ygf-tabs" role="tablist" aria-label="Yes-Girl">
               <span class="ygf-ind" aria-hidden="true"></span>
-              <button class="ygf-tab mono" role="tab" id="ygf-t1" aria-controls="ygf-p1" aria-selected="true">About</button>
+              <button class="ygf-tab mono" role="tab" id="ygf-t1" aria-controls="ygf-p1" aria-selected="true" data-nl="Over">About</button>
               <button class="ygf-tab mono" role="tab" id="ygf-t2" aria-controls="ygf-p2" aria-selected="false" tabindex="-1">Credits</button>
-              <button class="ygf-tab mono" role="tab" id="ygf-t3" aria-controls="ygf-p3" aria-selected="false" tabindex="-1">Music</button>
+              <button class="ygf-tab mono" role="tab" id="ygf-t3" aria-controls="ygf-p3" aria-selected="false" tabindex="-1" data-nl="Muziek">Music</button>
             </div>
-            <button class="ygf-x" type="button" aria-label="Close info"><span aria-hidden="true">×</span></button>
+            <button class="ygf-x" type="button" aria-label="Close info" data-nl-aria-label="Info sluiten"><span aria-hidden="true">×</span></button>
           </div>
           <div class="ygf-views">
             <div class="ygf-view is-on" role="tabpanel" id="ygf-p1" aria-labelledby="ygf-t1" tabindex="0">
-              <p class="ygf-lead">Eclectic and infectious music theatre about toxic love.</p>
-              <p class="ygf-text">Gavin-Viano and Congolese performer Hope Landu in a duet about the politics of a toxic relationship. Live electronic strings, heavy beats and a student big band.</p>
+              <p class="ygf-lead" data-nl="Eclectisch en aanstekelijk muziektheater over toxische liefde.">Eclectic and infectious music theatre about toxic love.</p>
+              <p class="ygf-text" data-nl="Gavin-Viano en de Congolese performer Hope Landu in een duet over de politiek van een toxische relatie. Live elektronische strijkers, zware beats en een studentenbigband.">Gavin-Viano and Congolese performer Hope Landu in a duet about the politics of a toxic relationship. Live electronic strings, heavy beats and a student big band.</p>
               <p class="ygf-facts mono">30 min · Theaterfestival De Parade · Rotterdam, Amsterdam, Utrecht</p>
             </div>
             <div class="ygf-view" role="tabpanel" id="ygf-p2" aria-labelledby="ygf-t2" tabindex="0" inert>
               <dl class="ygf-credits">
-                <div><dt>Director, writer &amp; Boy</dt><dd>Gavin-Viano</dd></div>
+                <div><dt data-nl="Regie, tekst &amp;amp; Boy">Director, writer &amp; Boy</dt><dd>Gavin-Viano</dd></div>
                 <div><dt>Girl</dt><dd>Hope Landu, Morena Stuger, Nona Yadira</dd></div>
-                <div><dt>Music production</dt><dd>Donna Lugassy, Jan Baars</dd></div>
-                <div><dt>Electronic strings</dt><dd>Teddy Sicking</dd></div>
-                <div><dt>Horns</dt><dd>Amsterdam Student Big Band</dd></div>
-                <div><dt>Lighting</dt><dd>Wes Broersen</dd></div>
-                <div><dt>Dramaturgy</dt><dd>Yahmani Blackman, Martine Manten</dd></div>
-                <div><dt>Production</dt><dd>Jostha Delima</dd></div>
-                <div><dt>Co-producers</dt><dd>Frascati, De Parade, Wisdom Lanes</dd></div>
+                <div><dt data-nl="Muziekproductie">Music production</dt><dd>Donna Lugassy, Jan Baars</dd></div>
+                <div><dt data-nl="Elektronische strijkers">Electronic strings</dt><dd>Teddy Sicking</dd></div>
+                <div><dt data-nl="Blazers">Horns</dt><dd>Amsterdam Student Big Band</dd></div>
+                <div><dt data-nl="Licht">Lighting</dt><dd>Wes Broersen</dd></div>
+                <div><dt data-nl="Dramaturgie">Dramaturgy</dt><dd>Yahmani Blackman, Martine Manten</dd></div>
+                <div><dt data-nl="Productie">Production</dt><dd>Jostha Delima</dd></div>
+                <div><dt data-nl="Coproducenten">Co-producers</dt><dd>Frascati, De Parade, Wisdom Lanes</dd></div>
               </dl>
             </div>
             <div class="ygf-view" role="tabpanel" id="ygf-p3" aria-labelledby="ygf-t3" tabindex="0" inert>
-              <p class="ygf-lead">Heavy beats under live strings and horns.</p>
-              <p class="ygf-text">Produced with Donna Lugassy. My song for the show is <em>Daffodil</em>; the story behind it is on the show site, next to the soundtrack.</p>
+              <p class="ygf-lead" data-nl="Zware beats onder live strijkers en blazers.">Heavy beats under live strings and horns.</p>
+              <p class="ygf-text" data-nl="Geproduceerd met Donna Lugassy. Mijn nummer voor de voorstelling is &lt;em&gt;Daffodil&lt;/em&gt;; het verhaal erachter staat op de site van de voorstelling, naast de soundtrack.">Produced with Donna Lugassy. My song for the show is <em>Daffodil</em>; the story behind it is on the show site, next to the soundtrack.</p>
               <div class="ygf-spot" data-playlist="https://open.spotify.com/track/2XMivi5GP3ope9rrPIHDpt" data-title="Daffodil"></div>
-              <a class="ygf-link mono" href="https://yes-girl.nl">Soundtrack &amp; behind the scenes <span aria-hidden="true">↗</span></a>
+              <a class="ygf-link mono" href="https://yes-girl.nl" data-nl="Soundtrack &amp;amp; achter de schermen &lt;span aria-hidden=&quot;true&quot;&gt;↗&lt;/span&gt;">Soundtrack &amp; behind the scenes <span aria-hidden="true">↗</span></a>
             </div>
           </div>
         </div>
@@ -133,9 +140,9 @@
 
     <div class="panel-body wrap">
       <div>
-        <p class="mono">01 · Theatre</p>
+        <p class="mono" data-nl="01 · Theater">01 · Theatre</p>
         <h3 class="panel-title" id="t-yes-girl">Yes-Girl</h3>
-        <p class="panel-sub">Gavin-Viano / Frascati Producties · music production</p>
+        <p class="panel-sub" data-nl="Gavin-Viano / Frascati Producties · muziekproductie">Gavin-Viano / Frascati Producties · music production</p>
       </div>
       <a class="pill" href="https://yes-girl.nl">yes-girl.nl ↗</a>
     </div>
@@ -147,55 +154,55 @@
     <svg class="grain" aria-hidden="true" focusable="false"><rect width="100%" height="100%" filter="url(#grain)"/></svg>
     <div class="vignette" aria-hidden="true"></div>
     <div class="corners" aria-hidden="true"><i></i><i></i><i></i><i></i></div>
-    <p class="credit mono">Photo · Bart Grietens</p>
+    <p class="credit mono" data-nl="Foto · Bart Grietens">Photo · Bart Grietens</p>
 
-    <div class="ygf" data-ygf>
+    <div class="ygf" data-reveal="crt" data-ygf>
       <div class="ygf-head">
         <p class="ygf-meta mono"><span class="ygf-tc">00:00:00</span> <span>Trailer &amp; teaser · HNT</span></p>
-        <button class="ygf-more mono" type="button" aria-controls="ap-info" aria-expanded="false">More info <span aria-hidden="true">+</span></button>
+        <button class="ygf-more mono" type="button" aria-controls="ap-info" aria-expanded="false" data-nl="Meer info &lt;span aria-hidden=&quot;true&quot;&gt;+&lt;/span&gt;">More info <span aria-hidden="true">+</span></button>
       </div>
       <div class="ygf-frame">
-        <video class="ygf-v" muted loop playsinline preload="none" poster="assets/apsom/reel.jpg" data-src="assets/apsom/reel.mp4" aria-hidden="true"></video>
+        <video class="ygf-v" muted loop playsinline preload="none" poster="assets/apsom/reel.jpg" data-src="assets/apsom/reel.mp4" data-start="14" aria-hidden="true"></video>
         <canvas class="ygf-px" aria-hidden="true"></canvas>
-        <button class="ygf-hit" type="button" aria-expanded="false" aria-controls="ap-info" aria-label="More about A plastic state of mind"></button>
+        <button class="ygf-hit" type="button" aria-expanded="false" aria-controls="ap-info" aria-label="More about A plastic state of mind" data-nl-aria-label="Meer over A plastic state of mind"></button>
         <span class="ygf-go mono" aria-hidden="true">Info +</span>
-        <div class="ygf-info" id="ap-info" role="region" aria-label="About A plastic state of mind" inert>
+        <div class="ygf-info" id="ap-info" role="region" aria-label="About A plastic state of mind" data-nl-aria-label="Over A plastic state of mind" inert>
           <div class="ygf-ibar">
             <div class="ygf-tabs" role="tablist" aria-label="A plastic state of mind">
               <span class="ygf-ind" aria-hidden="true"></span>
-              <button class="ygf-tab mono" role="tab" id="ap-t1" aria-controls="ap-p1" aria-selected="true">About</button>
+              <button class="ygf-tab mono" role="tab" id="ap-t1" aria-controls="ap-p1" aria-selected="true" data-nl="Over">About</button>
               <button class="ygf-tab mono" role="tab" id="ap-t2" aria-controls="ap-p2" aria-selected="false" tabindex="-1">Credits</button>
-              <button class="ygf-tab mono" role="tab" id="ap-t3" aria-controls="ap-p3" aria-selected="false" tabindex="-1">Music</button>
+              <button class="ygf-tab mono" role="tab" id="ap-t3" aria-controls="ap-p3" aria-selected="false" tabindex="-1" data-nl="Muziek">Music</button>
             </div>
-            <button class="ygf-x" type="button" aria-label="Close info"><span aria-hidden="true">×</span></button>
+            <button class="ygf-x" type="button" aria-label="Close info" data-nl-aria-label="Info sluiten"><span aria-hidden="true">×</span></button>
           </div>
           <div class="ygf-views">
             <div class="ygf-view is-on" role="tabpanel" id="ap-p1" aria-labelledby="ap-t1" tabindex="0">
-              <p class="ygf-lead">A musical ode to women and the power of sisterhood.</p>
-              <p class="ygf-text">Four young women held captive by a rebel commander during the Second Liberian Civil War. Gavin-Viano's own translation of <em>Eclipsed</em> by Danai Gurira, with an all-female cast.</p>
-              <p class="ygf-facts mono">Het Nationale Theater · HNTjong · on tour</p>
+              <p class="ygf-lead" data-nl="Een muzikale ode aan vrouwen en de kracht van zusterschap.">A musical ode to women and the power of sisterhood.</p>
+              <p class="ygf-text" data-nl="Vier jonge vrouwen, gevangen gehouden door een rebellencommandant tijdens de Tweede Liberiaanse Burgeroorlog. Gavin-Viano’s eigen vertaling van &lt;em&gt;Eclipsed&lt;/em&gt; van Danai Gurira, met een volledig vrouwelijke cast.">Four young women held captive by a rebel commander during the Second Liberian Civil War. Gavin-Viano's own translation of <em>Eclipsed</em> by Danai Gurira, with an all-female cast.</p>
+              <p class="ygf-facts mono" data-nl="Het Nationale Theater · HNTjong · op tournee">Het Nationale Theater · HNTjong · on tour</p>
             </div>
             <div class="ygf-view" role="tabpanel" id="ap-p2" aria-labelledby="ap-t2" tabindex="0" inert>
               <dl class="ygf-credits">
-                <div><dt>After</dt><dd><em>Eclipsed</em> by Danai Gurira</dd></div>
-                <div><dt>Translation &amp; direction</dt><dd>Gavin-Viano</dd></div>
-                <div><dt>Cast</dt><dd>Kimberley Agyarko, Nyassa Alberta, Shanaya Dap, Femi van Elshuis, Alix Konadu</dd></div>
+                <div><dt data-nl="Naar">After</dt><dd><em>Eclipsed</em> by Danai Gurira</dd></div>
+                <div><dt data-nl="Vertaling &amp;amp; regie">Translation &amp; direction</dt><dd>Gavin-Viano</dd></div>
+                <div><dt data-nl="Spel">Cast</dt><dd>Kimberley Agyarko, Nyassa Alberta, Shanaya Dap, Femi van Elshuis, Alix Konadu</dd></div>
                 <div><dt>Swing</dt><dd>Awa Ndiaye</dd></div>
-                <div><dt>Music</dt><dd>Jan Baars, Donna Lugassy</dd></div>
-                <div><dt>Scenography</dt><dd>Wael Qadriyeh</dd></div>
-                <div><dt>Lighting</dt><dd>Wes Broersen</dd></div>
-                <div><dt>Costumes</dt><dd>Fana Richters aka AiRich, Iris Elstrodt</dd></div>
-                <div><dt>Dramaturgy</dt><dd>Clarice Gargard, Danielle Wagenaar</dd></div>
-                <div><dt>Photography</dt><dd>Bart Grietens</dd></div>
+                <div><dt data-nl="Muziek">Music</dt><dd>Jan Baars, Donna Lugassy</dd></div>
+                <div><dt data-nl="Scenografie">Scenography</dt><dd>Wael Qadriyeh</dd></div>
+                <div><dt data-nl="Licht">Lighting</dt><dd>Wes Broersen</dd></div>
+                <div><dt data-nl="Kostuums">Costumes</dt><dd>Fana Richters aka AiRich, Iris Elstrodt</dd></div>
+                <div><dt data-nl="Dramaturgie">Dramaturgy</dt><dd>Clarice Gargard, Danielle Wagenaar</dd></div>
+                <div><dt data-nl="Fotografie">Photography</dt><dd>Bart Grietens</dd></div>
               </dl>
             </div>
             <div class="ygf-view" role="tabpanel" id="ap-p3" aria-labelledby="ap-t3" tabindex="0" inert>
               <p class="ygf-facts mono">Spotify</p>
-              <div class="ygf-spot" data-playlist="" data-title="A Plastic State of Mind"><span class="ygf-spot-empty mono">Playlist · link volgt</span></div>
-              <p class="ygf-facts mono">Behind the scenes</p>
+              <div class="ygf-spot" data-playlist="" data-title="A Plastic State of Mind"><span class="ygf-spot-empty mono" data-nl="Playlist · link volgt">Playlist · coming soon</span></div>
+              <p class="ygf-facts mono" data-nl="Achter de schermen">Behind the scenes</p>
               <ul class="ygf-bts mono">
-                <li>Foto's repetitie · volgt</li>
-                <li>Video's · volgt</li>
+                <li data-nl="Foto's repetitie · volgt">Rehearsal photos · coming soon</li>
+                <li data-nl="Video's · volgt">Videos · coming soon</li>
               </ul>
             </div>
           </div>
@@ -206,9 +213,9 @@
 
     <div class="panel-body wrap">
       <div>
-        <p class="mono">02 · Theatre</p>
+        <p class="mono" data-nl="02 · Theater">02 · Theatre</p>
         <h3 class="panel-title" id="t-apsom">A plastic state of mind</h3>
-        <p class="panel-sub">Gavin-Viano / Het Nationale Theater · music</p>
+        <p class="panel-sub" data-nl="Gavin-Viano / Het Nationale Theater · muziek">Gavin-Viano / Het Nationale Theater · music</p>
       </div>
       <a class="pill" href="https://www.hnt.nl/nl/voorstellingen/a-plastic-state-of-mind-sv3v">hnt.nl ↗</a>
     </div>
@@ -220,55 +227,55 @@
     <svg class="grain" aria-hidden="true" focusable="false"><rect width="100%" height="100%" filter="url(#grain)"/></svg>
     <div class="vignette" aria-hidden="true"></div>
     <div class="corners" aria-hidden="true"><i></i><i></i><i></i><i></i></div>
-    <p class="credit mono">Scene photo · Theater Utrecht × DOX</p>
+    <p class="credit mono" data-nl="Scènefoto · Theater Utrecht × DOX">Scene photo · Theater Utrecht × DOX</p>
 
-    <div class="ygf" data-ygf>
+    <div class="ygf" data-reveal="glitch" data-ygf>
       <div class="ygf-head">
         <p class="ygf-meta mono"><span class="ygf-tc">00:00:00</span> <span>Teaser · Theater Utrecht</span></p>
-        <button class="ygf-more mono" type="button" aria-controls="sj-info" aria-expanded="false">More info <span aria-hidden="true">+</span></button>
+        <button class="ygf-more mono" type="button" aria-controls="sj-info" aria-expanded="false" data-nl="Meer info &lt;span aria-hidden=&quot;true&quot;&gt;+&lt;/span&gt;">More info <span aria-hidden="true">+</span></button>
       </div>
       <div class="ygf-frame">
-        <video class="ygf-v" muted loop playsinline preload="none" poster="assets/sjenk/reel.jpg" data-src="assets/sjenk/reel.mp4" aria-hidden="true"></video>
+        <video class="ygf-v" muted loop playsinline preload="none" poster="assets/sjenk/reel.jpg" data-src="assets/sjenk/reel.mp4" data-start="7" aria-hidden="true"></video>
         <canvas class="ygf-px" aria-hidden="true"></canvas>
-        <button class="ygf-hit" type="button" aria-expanded="false" aria-controls="sj-info" aria-label="More about Sjenk"></button>
+        <button class="ygf-hit" type="button" aria-expanded="false" aria-controls="sj-info" aria-label="More about Sjenk" data-nl-aria-label="Meer over Sjenk"></button>
         <span class="ygf-go mono" aria-hidden="true">Info +</span>
-        <div class="ygf-info" id="sj-info" role="region" aria-label="About Sjenk" inert>
+        <div class="ygf-info" id="sj-info" role="region" aria-label="About Sjenk" data-nl-aria-label="Over Sjenk" inert>
           <div class="ygf-ibar">
             <div class="ygf-tabs" role="tablist" aria-label="Sjenk">
               <span class="ygf-ind" aria-hidden="true"></span>
-              <button class="ygf-tab mono" role="tab" id="sj-t1" aria-controls="sj-p1" aria-selected="true">About</button>
+              <button class="ygf-tab mono" role="tab" id="sj-t1" aria-controls="sj-p1" aria-selected="true" data-nl="Over">About</button>
               <button class="ygf-tab mono" role="tab" id="sj-t2" aria-controls="sj-p2" aria-selected="false" tabindex="-1">Credits</button>
-              <button class="ygf-tab mono" role="tab" id="sj-t3" aria-controls="sj-p3" aria-selected="false" tabindex="-1">Music</button>
+              <button class="ygf-tab mono" role="tab" id="sj-t3" aria-controls="sj-p3" aria-selected="false" tabindex="-1" data-nl="Muziek">Music</button>
             </div>
-            <button class="ygf-x" type="button" aria-label="Close info"><span aria-hidden="true">×</span></button>
+            <button class="ygf-x" type="button" aria-label="Close info" data-nl-aria-label="Info sluiten"><span aria-hidden="true">×</span></button>
           </div>
           <div class="ygf-views">
             <div class="ygf-view is-on" role="tabpanel" id="sj-p1" aria-labelledby="sj-t1" tabindex="0">
-              <p class="ygf-lead">A hip-hop opera about group pressure, drill rap and identity.</p>
-              <p class="ygf-text">Three schoolmates dream of a breakthrough. While shooting a drill video, the shoot spirals out of hand. An explosion of music and sharp lyrics takes over the theatre.</p>
+              <p class="ygf-lead" data-nl="Een hiphopopera over groepsdruk, drillrap en identiteit.">A hip-hop opera about group pressure, drill rap and identity.</p>
+              <p class="ygf-text" data-nl="Drie klasgenoten dromen van een doorbraak. Tijdens de opnames van een drillvideo loopt de shoot uit de hand. Een explosie van muziek en scherpe teksten neemt het theater over.">Three schoolmates dream of a breakthrough. While shooting a drill video, the shoot spirals out of hand. An explosion of music and sharp lyrics takes over the theatre.</p>
               <p class="ygf-facts mono">Theater Utrecht × DOX</p>
             </div>
             <div class="ygf-view" role="tabpanel" id="sj-p2" aria-labelledby="sj-t2" tabindex="0" inert>
               <dl class="ygf-credits">
-                <div><dt>Text, direction &amp; songwriting</dt><dd>Gavin-Viano</dd></div>
-                <div><dt>Co-author</dt><dd>Vera Morina</dd></div>
-                <div><dt>Cast</dt><dd>Kim Aikman, Jilviën Oosterwolde, Juan Zyad</dd></div>
-                <div><dt>Music</dt><dd>Jan Baars, Marijn Nikerk</dd></div>
+                <div><dt data-nl="Tekst, regie &amp;amp; songwriting">Text, direction &amp; songwriting</dt><dd>Gavin-Viano</dd></div>
+                <div><dt data-nl="Co-auteur">Co-author</dt><dd>Vera Morina</dd></div>
+                <div><dt data-nl="Spel">Cast</dt><dd>Kim Aikman, Jilviën Oosterwolde, Juan Zyad</dd></div>
+                <div><dt data-nl="Muziek">Music</dt><dd>Jan Baars, Marijn Nikerk</dd></div>
                 <div><dt>Coaching</dt><dd>Anne Maike Mertens</dd></div>
-                <div><dt>Dramaturgy</dt><dd>Maarten van Hinte (RIGHTABOUTNOW INC.)</dd></div>
-                <div><dt>Scenography</dt><dd>Julian Maiwald, Scott Robin Jun</dd></div>
-                <div><dt>Sound design</dt><dd>Bauke Moerman</dd></div>
-                <div><dt>Video design</dt><dd>Hendrik Walther</dd></div>
-                <div><dt>Production</dt><dd>Theater Utrecht, co-produced with DOX</dd></div>
+                <div><dt data-nl="Dramaturgie">Dramaturgy</dt><dd>Maarten van Hinte (RIGHTABOUTNOW INC.)</dd></div>
+                <div><dt data-nl="Scenografie">Scenography</dt><dd>Julian Maiwald, Scott Robin Jun</dd></div>
+                <div><dt data-nl="Geluidsontwerp">Sound design</dt><dd>Bauke Moerman</dd></div>
+                <div><dt data-nl="Videotechnisch ontwerp">Video design</dt><dd>Hendrik Walther</dd></div>
+                <div><dt data-nl="Productie">Production</dt><dd data-nl="Theater Utrecht, coproductie met DOX">Theater Utrecht, co-produced with DOX</dd></div>
               </dl>
             </div>
             <div class="ygf-view" role="tabpanel" id="sj-p3" aria-labelledby="sj-t3" tabindex="0" inert>
               <p class="ygf-facts mono">Spotify</p>
-              <div class="ygf-spot" data-playlist="" data-title="Sjenk"><span class="ygf-spot-empty mono">Playlist · link volgt</span></div>
-              <p class="ygf-facts mono">Behind the scenes</p>
+              <div class="ygf-spot" data-playlist="" data-title="Sjenk"><span class="ygf-spot-empty mono" data-nl="Playlist · link volgt">Playlist · coming soon</span></div>
+              <p class="ygf-facts mono" data-nl="Achter de schermen">Behind the scenes</p>
               <ul class="ygf-bts mono">
-                <li>Foto's repetitie · volgt</li>
-                <li>Video's · volgt</li>
+                <li data-nl="Foto's repetitie · volgt">Rehearsal photos · coming soon</li>
+                <li data-nl="Video's · volgt">Videos · coming soon</li>
               </ul>
             </div>
           </div>
@@ -279,22 +286,22 @@
 
     <div class="panel-body wrap">
       <div>
-        <p class="mono">03 · Theatre</p>
+        <p class="mono" data-nl="03 · Theater">03 · Theatre</p>
         <h3 class="panel-title" id="t-sjenk">Sjenk</h3>
-        <p class="panel-sub">Gavin-Viano / Theater Utrecht × DOX · music</p>
+        <p class="panel-sub" data-nl="Gavin-Viano / Theater Utrecht × DOX · muziek">Gavin-Viano / Theater Utrecht × DOX · music</p>
       </div>
     </div>
   </section>
 
   <div class="wrap tiles">
-    <article class="tile">
-      <span class="tile-media" style="--c:#5c4636"></span>
+    <button class="tile" data-soon type="button">
+      <span class="tile-media" style="--c:#5c4636"><img src="assets/img/cover-melody.jpg" alt="Scene from A Melody for Grownups" data-nl-alt="Scène uit A Melody for Grownups" width="640" height="480" loading="lazy" decoding="async"></span>
       <span class="tile-meta"><span class="tile-title">A Melody for Grownups</span><span class="mono">Boulevard</span></span>
-    </article>
-    <article class="tile">
-      <span class="tile-media" style="--c:#3a1512"></span>
+    </button>
+    <button class="tile" data-soon type="button">
+      <span class="tile-media" style="--c:#3a1512"><img src="assets/img/cover-arm.jpg" alt="Cover of the EP Arm met een dure smaak" data-nl-alt="Hoes van de EP Arm met een dure smaak" width="480" height="480" loading="lazy" decoding="async"></span>
       <span class="tile-meta"><span class="tile-title">Arm met een dure smaak</span><span class="mono">HNTjong</span></span>
-    </article>
+    </button>
   </div>
 
   <!-- 2. SONGS -->
@@ -308,97 +315,366 @@
     <svg class="grain" aria-hidden="true" focusable="false"><rect width="100%" height="100%" filter="url(#grain)"/></svg>
     <div class="vignette" aria-hidden="true"></div>
     <div class="corners" aria-hidden="true"><i></i><i></i><i></i><i></i></div>
-    <p class="todo">[YOUR PHOTO · studio session]</p>
+    <div class="yt-bg" data-yt="ZdKYi5ekshM" data-start="38" role="button" tabindex="0" aria-label="Play the Breakthrough video with sound" data-nl-aria-label="Speel de Breakthrough-clip af met geluid"><img class="yt-poster" src="assets/img/breakthrough-mv.jpg" alt="" width="960" height="409" loading="lazy" decoding="async"><span class="yt-play" aria-hidden="true"></span><span class="yt-hint mono" aria-hidden="true" data-nl="▶ met geluid">▶ with sound</span></div>
     <div class="panel-body wrap">
       <div>
         <p class="mono">04 · Song</p>
         <h3 class="panel-title" id="t-breakthrough">Breakthrough</h3>
-        <p class="panel-sub">TWICE · written &amp; produced w/ Rajan Muse, Ronnie Icon</p>
+        <p class="panel-sub" data-nl="TWICE · geschreven &amp;amp; geproduceerd met Rajan Muse, Ronnie Icon">TWICE · written &amp; produced w/ Rajan Muse, Ronnie Icon</p>
       </div>
-      <a class="pill" href="https://open.spotify.com/track/4270Icl47bsR6qAfSfpqP4">Listen ↗</a>
+      <div class="pills">
+        <a class="pill yt-watch" href="https://www.youtube.com/watch?v=ZdKYi5ekshM" data-nl="▶ Bekijk de clip">▶ Watch the video</a>
+        <a class="pill" href="https://open.spotify.com/track/4270Icl47bsR6qAfSfpqP4" data-nl="Luister ↗">Listen ↗</a>
+      </div>
     </div>
+    <button class="yt-close" type="button" aria-label="Close video" data-nl-aria-label="Sluit video">×</button>
   </section>
 
-  <section class="panel" id="kitchen-beat" style="--panel-bg:#1f2a33" aria-labelledby="t-kitchen-beat">
-    <img class="lofi" src="assets/img/kitchen-beat.jpg" alt="" width="480" height="270" loading="lazy" decoding="async">
+  <section class="panel" id="mmm" style="--panel-bg:#123247" aria-labelledby="t-mmm">
+    <img class="lofi" src="assets/img/mmm.jpg" alt="" width="480" height="270" loading="lazy" decoding="async">
     <svg class="grain" aria-hidden="true" focusable="false"><rect width="100%" height="100%" filter="url(#grain)"/></svg>
     <div class="vignette" aria-hidden="true"></div>
     <div class="corners" aria-hidden="true"><i></i><i></i><i></i><i></i></div>
-    <p class="todo">[YOUR PHOTO · writing room at night]</p>
     <div class="panel-body wrap">
       <div>
         <p class="mono">05 · Song</p>
-        <h3 class="panel-title" id="t-kitchen-beat">Kitchen Beat</h3>
-        <p class="panel-sub">NCT 127 · written &amp; produced w/ Rajan Muse, Ronnie Icon</p>
+        <h3 class="panel-title" id="t-mmm">MMM</h3>
+        <p class="panel-sub" data-nl="TREASURE · co-write">TREASURE · co-write</p>
       </div>
-      <a class="pill" href="https://open.spotify.com/track/5WKdSPnqo0EiYZideAlDQ1">Listen ↗</a>
+      <a class="pill" href="https://open.spotify.com/track/7DlfhY3YfQKi97j0DXihen" data-nl="Luister ↗">Listen ↗</a>
     </div>
   </section>
 
   <div class="wrap strip">
-    <p class="mono">Also written for</p>
-    <p>TREASURE, NMIXX, Kang Daniel, GWSN, Kis-My-Ft2, King &amp; Prince</p>
+    <p class="mono" data-nl="Ook geschreven voor">Also written for</p>
+    <p>NCT 127, NMIXX, Kang Daniel, GWSN, Kis-My-Ft2, King &amp; Prince</p>
   </div>
 
   <div class="wrap tiles tiles--5">
-    <article class="tile">
-      <span class="tile-media" style="--c:#8a6a4f"></span>
-      <span class="tile-meta"><span class="tile-title">MMM</span><span class="mono">TREASURE</span></span>
-    </article>
-    <article class="tile">
-      <span class="tile-media" style="--c:#2f3b2e"></span>
-      <span class="tile-meta"><span class="tile-title">O.O</span><span class="mono">NMIXX</span></span>
-    </article>
-    <article class="tile">
-      <span class="tile-media" style="--c:#b88f6a"></span>
-      <span class="tile-meta"><span class="tile-title">Boy Magia</span><span class="mono">Vanderpump Rules</span></span>
-    </article>
-    <article class="tile">
+    <a class="tile" href="https://open.spotify.com/track/5WKdSPnqo0EiYZideAlDQ1">
+      <span class="tile-media" style="--c:#1f2a33"><img src="assets/img/cover-kitchen.jpg" alt="Cover of Awaken by NCT 127" data-nl-alt="Hoes van Awaken van NCT 127" width="480" height="480" loading="lazy" decoding="async"></span>
+      <span class="tile-meta"><span class="tile-title">Kitchen Beat</span><span class="mono">NCT 127 ↗</span></span>
+    </a>
+    <button class="tile" type="button" data-explainer="ditd-modal" aria-haspopup="dialog" aria-controls="ditd-modal">
+      <span class="tile-media"><img src="assets/img/ditd-cover.jpg" alt="Cover of Down In The Darkness: Aika Zabala against a sky full of stars" data-nl-alt="Hoes van Down In The Darkness: Aika Zabala tegen een sterrenhemel" width="640" height="640" loading="lazy" decoding="async"></span>
+      <span class="tile-meta"><span class="tile-title">Down In The Darkness</span><span class="mono">feat. Aika Zabala +</span></span>
+    </button>
+    <a class="tile" href="https://open.spotify.com/track/44zfpg3ndtGESsgpTbWeyE">
+      <span class="tile-media" style="--c:#2f3b2e"><img src="assets/img/cover-oo.jpg" alt="Cover of AD MARE by NMIXX" data-nl-alt="Hoes van AD MARE van NMIXX" width="480" height="480" loading="lazy" decoding="async"></span>
+      <span class="tile-meta"><span class="tile-title">O.O</span><span class="mono">NMIXX ↗</span></span>
+    </a>
+    <button class="tile" data-soon type="button">
       <span class="tile-media" style="--c:#3b2f3f"></span>
       <span class="tile-meta"><span class="tile-title">Next Mistake</span><span class="mono">Good Trouble</span></span>
-    </article>
-    <article class="tile">
-      <span class="tile-media" style="--c:#1f2a33"></span>
-      <span class="tile-meta"><span class="tile-title">Down In The Darkness</span><span class="mono">Kiss Kiss</span></span>
-    </article>
+    </button>
   </div>
 
   <!-- 3. EDUCATION -->
-  <div class="wrap section-head">
-    <h2 id="education">Education</h2>
-    <p class="mono">Music education · AI</p>
-  </div>
 
   <div class="wrap tiles">
-    <a class="tile tile--wide" id="ervarenofkunnen" href="https://ervarenofkunnen.nl" style="--c:#5c4636">
+    <button class="tile tile--wide" id="education" type="button" aria-haspopup="dialog" aria-controls="edu-modal">
       <span class="tile-media">
-        <img src="assets/img/ervarenofkunnen.jpg" alt="" width="480" height="270" loading="lazy" decoding="async">
+        <img src="assets/img/ervarenofkunnen.jpg" alt="Jan Baars with students around a score" data-nl-alt="Jan Baars met leerlingen rond een partituur" width="1200" height="711" loading="lazy" decoding="async">
         <span class="tile-wide-text">
-          <span class="mono">Website · Exam programme</span>
-          <span class="tile-wide-title">Ervaren of kunnen?</span>
+          <span class="mono" data-nl="Muziekonderwijs · AI">Music education · AI</span>
+          <span class="tile-wide-title" data-nl="Onderwijs">Education</span>
         </span>
-        <span class="pill pill--yellow">ervarenofkunnen.nl ↗</span>
+        <span class="pill pill--yellow">Open +</span>
       </span>
-      <span class="tile-meta"><span class="tile-title">Ervaren of kunnen?</span><span class="mono">with Saul de Caluwé</span></span>
-    </a>
-    <a class="tile" href="https://huggingface.co/spaces/IndyOak/DoorzoekOnbehaardeApen">
-      <span class="tile-media" style="--c:#9b93a6"></span>
-      <span class="tile-meta"><span class="tile-title">Wat was dat ook alweer?</span><span class="mono">Demo ↗</span></span>
-    </a>
-    <article class="tile">
-      <span class="tile-media" style="--c:#e6e1ea"></span>
-      <span class="tile-meta"><span class="tile-title">Open letter</span></span>
-    </article>
-    <article class="tile">
-      <span class="tile-media" style="--c:#5c4636"></span>
-      <span class="tile-meta"><span class="tile-title">Boze Geesten</span><span class="mono">Podcast</span></span>
-    </article>
-    <article class="tile">
-      <span class="tile-media" style="--c:#2f3b2e"></span>
-      <span class="tile-meta"><span class="tile-title">NOLAI</span><span class="mono">Teacher in residence</span></span>
-    </article>
+    </button>
   </div>
 
+  <div class="edu-modal" id="edu-modal" role="dialog" aria-modal="true" aria-labelledby="edu-title" hidden>
+    <div class="edu-dim" aria-hidden="true"></div>
+    <div class="edu-win">
+    <img class="edu-bg" src="assets/img/ervarenofkunnen.jpg" alt="" width="1200" height="711" decoding="async">
+    <div class="edu-shade" aria-hidden="true"></div>
+    <svg class="edu-grain" aria-hidden="true" focusable="false"><rect width="100%" height="100%" filter="url(#grain)"/></svg>
+    <div class="edu-scan" aria-hidden="true"></div>
+    <div class="edu-scroll">
+      <div class="edu-inner wrap">
+        <header class="edu-head">
+          <p class="mono" data-nl="Muziekonderwijs · AI">Music education · AI</p>
+          <h2 id="edu-title" data-nl="Onderwijs">Education</h2>
+        </header>
+        <div class="tiles edu-tiles">
+          <button class="tile" data-explainer="eok-modal" type="button" aria-haspopup="dialog" aria-controls="eok-modal">
+            <span class="tile-media"><img src="assets/img/eok-site.jpg" alt="Screenshot of ervarenofkunnen.nl" data-nl-alt="Screenshot van ervarenofkunnen.nl" width="900" height="675" loading="lazy" decoding="async"></span>
+            <span class="tile-meta"><span class="tile-title">Ervaren of kunnen?</span><span class="mono" data-nl="Lees +">Read +</span></span>
+          </button>
+          <button class="tile" data-explainer="nolai-modal" type="button" aria-haspopup="dialog" aria-controls="nolai-modal">
+            <span class="tile-media"><img src="assets/img/nolai-tile.jpg" alt="Jan Baars, portrait taken for NOLAI" data-nl-alt="Jan Baars, portretfoto gemaakt voor NOLAI" width="533" height="400" loading="lazy" decoding="async"></span>
+            <span class="tile-meta"><span class="tile-title">NOLAI</span><span class="mono" data-nl="Lees +">Read +</span></span>
+          </button>
+          <button class="tile" data-explainer="wwd-modal" type="button" aria-haspopup="dialog" aria-controls="wwd-modal">
+            <span class="tile-media ww-tile" aria-hidden="true"><span class="ww-tile-field"><span class="ww-tile-glass"></span><span data-nl="welk fragment zoek je?">which moment are you after?</span></span><span class="ww-tile-hl"></span><span class="ww-tile-hl ww-tile-hl--b"></span></span>
+            <span class="tile-meta"><span class="tile-title">Wat was dat ook alweer?</span><span class="mono" data-nl="Lees +">Read +</span></span>
+          </button>
+          <button class="tile" data-explainer="bg-modal" type="button" aria-haspopup="dialog" aria-controls="bg-modal">
+            <span class="tile-media"><img src="assets/img/bg-thumb.jpg" alt="Jan Baars at the microphone of the Boze Geesten podcast" data-nl-alt="Jan Baars achter de microfoon bij de podcast Boze Geesten" width="1280" height="720" loading="lazy" decoding="async"></span>
+            <span class="tile-meta"><span class="tile-title">Boze Geesten</span><span class="mono">Podcast +</span></span>
+          </button>
+        </div>
+      </div>
+    </div>
+    </div>
+    <button class="edu-close" type="button" aria-label="Close Education" data-nl-aria-label="Onderwijs sluiten">✕</button>
+  </div>
+
+  <div class="eok-modal" id="eok-modal" role="dialog" aria-modal="true" aria-labelledby="eok-title" hidden>
+    <div class="eok-win">
+      <div class="eok-bar">
+        <button class="eok-back" type="button" data-nl="← Onderwijs">← Education</button>
+        <p class="mono eok-crumb" data-nl="Jan Baars · Onderwijs · Ervaren of kunnen?">Jan Baars · Education · Ervaren of kunnen?</p>
+      </div>
+      <img class="eok-shot" src="assets/img/eok-site.jpg" alt="" width="900" height="675" decoding="async">
+      <div class="eok-scroll">
+        <div class="eok-inner wrap">
+          <header class="eok-head">
+            <p class="mono eok-kicker" data-nl="Website · met Saul de Caluwé">Website · with Saul de Caluwé</p>
+            <h2 class="eok-title" id="eok-title"><span class="w"><span>Ervaren</span></span> <span class="w"><span>of</span></span> <span class="w"><span>kunnen?</span></span></h2>
+            <p class="eok-lead" data-nl="Muziek op het vwo, in drie vragen.">Music in the Dutch vwo exam, in three questions.</p>
+          </header>
+          <div class="eok-cards">
+            <article class="eok-card eok-card--lilac">
+              <p class="mono" data-nl="01 · Waarom we het maakten">01 · Why we made it</p>
+              <p data-nl="Het nieuwe concept-examenprogramma muziek maakt van zingen en spelen “ervaringsdoelen”, zonder niveau, en deelt één sjabloon met vier andere kunstvakken. Dat kun je in een brief zeggen. Wij wilden dat mensen het voelen.">The new draft exam programme for music turns singing and playing into “experience goals” without a level, and shares one template with four other arts. A letter can say that. We wanted people to feel it.</p>
+            </article>
+            <article class="eok-card eok-card--coral">
+              <p class="mono" data-nl="02 · Waarom het werkt">02 · Why it works</p>
+              <p data-nl="Geen betoog vooraf. Je beantwoordt zelf drie vragen: haalt Sam het, bij welk kunstvak hoort dit doel, wat moet een leerling kunnen? Je eigen antwoord maakt het argument. De feiten komen daarna.">No essay up front. You answer three questions yourself: does Sam pass, which art is this goal from, what should a pupil be able to do? Your own answer makes the argument. The facts come after.</p>
+            </article>
+            <article class="eok-card eok-card--white">
+              <p class="mono" data-nl="03 · Wat we voorstellen">03 · What we propose</p>
+              <p data-nl="Een minimumniveau voor samen musiceren. Thema’s vanuit de muziek: schoonheid, techniek, vakmanschap. Een korte canon op een tijdlijn, met basisnotatie.">A minimum level for making music together. Themes seen through music: beauty, technique, craft. A short canon on a timeline, with basic notation.</p>
+            </article>
+          </div>
+          <div class="eok-foot">
+            <p class="mono eok-dates" data-nl="Concept v1 · okt 2026 → definitief programma · sept 2028">Draft v1 · Oct 2026 → final programme · Sept 2028</p>
+            <a class="eok-cta" href="https://ervarenofkunnen.nl" target="_blank" rel="noopener" data-nl="Naar ervarenofkunnen.nl &lt;span aria-hidden=&quot;true&quot;&gt;↗&lt;/span&gt;">Visit ervarenofkunnen.nl <span aria-hidden="true">↗</span></a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div class="eok-modal eok-modal--nolai" id="nolai-modal" role="dialog" aria-modal="true" aria-labelledby="nolai-title" hidden>
+    <div class="eok-win">
+      <div class="eok-bar">
+        <button class="eok-back" type="button" data-nl="← Onderwijs">← Education</button>
+        <p class="mono eok-crumb" data-nl="Jan Baars · Onderwijs · NOLAI">Jan Baars · Education · NOLAI</p>
+      </div>
+      <pre class="nl-code" aria-hidden="true">lesson = Lesson(group="3v", subject="music")
+for pupil in lesson.pupils:
+    signal = observe(pupil.work)
+    if signal.needs_help:
+        teacher.notify(pupil, why=signal.reason)
+
+# the teacher decides
+question = classroom.ask()
+prototype = co_create(teachers, researchers, developers)
+validate(prototype) -> School(</pre>
+      <span class="nl-tri" aria-hidden="true"></span>
+      <img class="eok-shot" src="assets/img/nolai-tile.jpg" alt="" width="533" height="400" decoding="async">
+      <div class="eok-scroll">
+        <div class="eok-inner wrap">
+          <div class="nl-top">
+          <header class="eok-head">
+            <p class="mono eok-kicker" data-nl="Teacher in residence · sinds 2026">Teacher in residence · since 2026</p>
+            <h2 class="eok-title nl-title" id="nolai-title"><span class="w"><span>NOL<b>AI</b></span></span></h2>
+            <p class="nl-name"><b>N</b>ationaal <b>O</b>nderwijs<b>l</b>ab <b>AI</b></p>
+            <p class="eok-lead" data-nl="Elke donderdag ruil ik mijn muzieklokaal in voor het lab, drie jaar lang. Als teacher in residence breng ik de praktijk van de klas in het onderzoek naar AI in het onderwijs.">Every Thursday I swap my music classroom for the lab, for three years. As a teacher in residence I bring the practice of the classroom into research on AI in education.</p>
+          </header>
+          <figure class="nl-photo">
+            <img src="assets/img/nolai-portrait.webp" alt="Jan Baars looking through his hands like binoculars" data-nl-alt="Jan Baars kijkt door zijn handen als een verrekijker" width="533" height="720" decoding="async">
+          </figure>
+          </div>
+          <div class="nl-do">
+            <p class="mono nl-label" data-nl="Wat ik er doe">What I do there</p>
+            <div class="nl-do-grid">
+              <article class="eok-card nl-fact">
+                <p class="mono nl-num">01</p>
+                <h3 data-nl="Van klas naar school">From class to school</h3>
+                <p data-nl="Co-implementatie: hoe wordt AI die in één klas werkt onderdeel van een hele school? Daarvoor komt er een readiness scan, die scholen laat zien waar ze staan.">Co-implementation: how does AI that works in one class become part of a whole school? A readiness scan will show schools where they stand.</p>
+              </article>
+              <article class="eok-card nl-fact">
+                <p class="mono nl-num">02</p>
+                <h3 data-nl="Technologie voor AI">Technology for AI</h3>
+                <p data-nl="In de focusgroep technologie denk ik mee over projecten als Efficiënter wachten op de leraar en een framework voor contentgeneratie voor leraren en leerlingen.">In the technology focus group I think along on projects like Waiting for the teacher more efficiently, and a framework for generating content for teachers and pupils.</p>
+              </article>
+              <article class="eok-card nl-fact">
+                <p class="mono nl-num">03</p>
+                <h3 data-nl="De rol zelf">The role itself</h3>
+                <p data-nl="Met de andere teachers in residence geven we vorm aan wat deze rol is. Ik schrijf de onboarding voor de leraren die in september 2027 beginnen.">With the other teachers in residence I shape what this role is. I am writing the onboarding for the teachers who start in September 2027.</p>
+              </article>
+              <article class="eok-card nl-fact">
+                <p class="mono nl-num">04</p>
+                <h3 data-nl="Vertellen">Telling it</h3>
+                <p data-nl="Ik vertel scholen wat NOLAI doet, zoals op 8 december 2026 bij Stichting Het Zelfstandig Gymnasium.">I tell schools what NOLAI does, as at a meeting of Stichting Het Zelfstandig Gymnasium on 8 December 2026.</p>
+              </article>
+            </div>
+          </div>
+          <div class="eok-foot nl-foot">
+            <p class="mono eok-dates" data-nl="NOLAI · Radboud Universiteit · 2022–2032, Nationaal Groeifonds">NOLAI · Radboud University · 2022–2032, National Growth Fund</p>
+            <a class="eok-cta" href="https://www.ru.nl/nolai" target="_blank" rel="noopener" data-nl="Naar NOLAI &lt;span aria-hidden=&quot;true&quot;&gt;↗&lt;/span&gt;">Visit NOLAI <span aria-hidden="true">↗</span></a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div class="eok-modal eok-modal--ditd" id="ditd-modal" role="dialog" aria-modal="true" aria-labelledby="ditd-title" data-rise hidden>
+    <div class="eok-scrim"></div>
+    <div class="eok-win">
+      <div class="dt-sky" aria-hidden="true"><span class="dt-sky-a"></span><span class="dt-sky-b"></span></div>
+      <div class="eok-bar">
+        <button class="eok-back" type="button">← Songs</button>
+        <p class="mono eok-crumb">Jan Baars · Songs · Down In The Darkness</p>
+      </div>
+      <img class="eok-shot" src="assets/img/ditd-cover.jpg" alt="" aria-hidden="true" width="640" height="640">
+      <div class="eok-scroll">
+        <div class="eok-inner wrap">
+          <header class="dt-top">
+            <div class="dt-head">
+              <p class="mono eok-kicker" data-nl="Single · 31 oktober 2018">Single · 31 October 2018</p>
+              <h2 class="eok-title" id="ditd-title"><span class="w"><span>Down</span></span> <span class="w"><span>In</span></span> <span class="w"><span>The</span></span> <span class="w"><span>Darkness</span></span></h2>
+              <p class="dt-by">Jan Baars <i>feat.</i> Aika Zabala</p>
+              <p class="eok-lead" data-nl="Uitgebracht op Halloween 2018, en sindsdien duikt hij steeds op in het donker: in horrorgames, onder de aftiteling van films en in een YouTube-documentaire over klimaatverandering.">Released on Halloween 2018, and it keeps turning up in the dark: in horror games, under the end credits of films and in a YouTube documentary about climate change.</p>
+            </div>
+            <figure class="dt-art eok-target"><img src="assets/img/ditd-cover.jpg" alt="Cover of Down In The Darkness: Aika Zabala against a sky full of stars" data-nl-alt="Hoes van Down In The Darkness: Aika Zabala tegen een sterrenhemel" width="640" height="640"></figure>
+          </header>
+
+          <div class="ygf-spot dt-spot eok-rise" data-playlist="https://open.spotify.com/track/4Xf0yoAgMC5Y0047Qp8Bzh" data-title="Down in the Darkness"></div>
+
+          <section class="dt-voice eok-rise" aria-labelledby="dt-voice-h">
+            <p class="mono dt-label" data-nl="De stem">The voice</p>
+            <h3 class="dt-voice-name" id="dt-voice-h">Aika Zabala <span aria-hidden="true">→</span> <em>a!ka</em></h3>
+            <p class="dt-voice-txt" data-nl="Aika zong dit nummer in 2018, toen ze nog als freelance zangeres voor sync-klanten werkte. Nu treedt ze op als &lt;b&gt;a!ka&lt;/b&gt;: popzangeres, songwriter en producer uit Bataan op de Filipijnen, met ruim een miljoen maandelijkse luisteraars op Spotify (december 2026). Op 28 november 2026 stond ze op het Harana Music Festival in Metro Manila.">Aika sang this song in 2018, back when she was a freelance vocalist for sync-licensing clients. Today she performs as <b>a!ka</b>: a pop singer, songwriter and producer from Bataan in the Philippines, with more than a million monthly listeners on Spotify (December 2026). On 28 November 2026 she played the Harana Music Festival in Metro Manila.</p>
+            <a class="dt-link mono" href="https://open.spotify.com/artist/6joZG8wmwfEVAxWSEhezJA" target="_blank" rel="noopener" data-nl="a!ka op Spotify ↗">a!ka on Spotify ↗</a>
+          </section>
+
+          <section class="dt-credits" aria-labelledby="dt-credits-h">
+            <p class="mono dt-label" id="dt-credits-h">Credits</p>
+            <dl class="dt-roll">
+              <div class="dt-row"><dt data-nl="Geschreven door">Written by</dt><dd>Jan Baars, Tom Hoy</dd></div>
+              <div class="dt-row"><dt data-nl="Zang">Vocals</dt><dd>Aika Zabala</dd></div>
+              <div class="dt-row"><dt data-nl="Productie">Produced by</dt><dd>Jan Baars</dd></div>
+              <div class="dt-row"><dt data-nl="Uitgebracht">Released</dt><dd data-nl="31 oktober 2018">31 October 2018</dd></div>
+              <div class="dt-row"><dt data-nl="Duur">Length</dt><dd>3:31</dd></div>
+            </dl>
+          </section>
+
+          <section class="dt-credits" aria-labelledby="dt-heard-h">
+            <p class="mono dt-label" id="dt-heard-h" data-nl="Te horen in">Heard in</p>
+            <dl class="dt-roll">
+              <div class="dt-row"><dt>Film</dt><dd>Kiss Kiss <small>Red Rabbit Pictures</small></dd></div>
+              <div class="dt-row dt-row--cont"><dt>Film</dt><dd><a href="https://www.imdb.com/title/tt10331140/" target="_blank" rel="noopener">Evil Little Things</a> <small data-nl="aftiteling">end credits</small></dd></div>
+              <div class="dt-row"><dt>Games</dt><dd><a href="https://www.igdb.com/games/the-beast-inside/credits" target="_blank" rel="noopener">The Beast Inside</a> <small data-nl="aftiteling">end credits</small></dd></div>
+              <div class="dt-row dt-row--cont"><dt>Games</dt><dd><a href="https://store.steampowered.com/app/1122180/" target="_blank" rel="noopener">Curse of Anabelle</a> <small data-nl="Rockwise Entertainment, Turkije">Rockwise Entertainment, Turkey</small></dd></div>
+              <div class="dt-row"><dt>YouTube</dt><dd><a href="https://youtu.be/HStCv8ixyWg" target="_blank" rel="noopener">Geri dönülemeyecek o noktaya sadece 12 yıl kaldı!</a> <small data-nl="Barış Özcan, in de laatste 30 seconden">Barış Özcan, in the last 30 seconds</small></dd></div>
+              <div class="dt-row"><dt data-nl="Modefilm">Fashion film</dt><dd>Rhythm To Your Happiness <small>KhuongVu × Lahuga</small></dd></div>
+              <div class="dt-row"><dt data-nl="Bibliotheek">Library</dt><dd><a href="https://artlist.io/royalty-free-music/song/down-in-the-darkness/5798" target="_blank" rel="noopener">Artlist</a> <small>Sounds for Picture</small></dd></div>
+            </dl>
+          </section>
+
+          <div class="eok-foot dt-foot">
+            <p class="mono eok-dates">Jan Baars feat. Aika Zabala · 3:31</p>
+            <div class="dt-ctas">
+              <a class="eok-cta" href="https://open.spotify.com/track/4Xf0yoAgMC5Y0047Qp8Bzh" target="_blank" rel="noopener" data-nl="Luister op Spotify &lt;span aria-hidden=&quot;true&quot;&gt;↗&lt;/span&gt;">Listen on Spotify <span aria-hidden="true">↗</span></a>
+              <a class="eok-cta dt-cta-ghost" href="https://artlist.io/royalty-free-music/song/down-in-the-darkness/5798" target="_blank" rel="noopener" data-nl="Licentie via Artlist &lt;span aria-hidden=&quot;true&quot;&gt;↗&lt;/span&gt;">License on Artlist <span aria-hidden="true">↗</span></a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Boze Geesten: podcast episode, studio / on-air identity -->
+  <div class="eok-modal eok-modal--bg" id="bg-modal" role="dialog" aria-modal="true" aria-labelledby="bg-title" data-rise hidden>
+    <div class="eok-scrim"></div>
+    <div class="eok-win">
+      <div class="eok-bar">
+        <button class="eok-back" type="button" data-nl="← Onderwijs">← Education</button>
+        <p class="mono eok-crumb" data-nl="Jan Baars · Onderwijs · Boze Geesten">Jan Baars · Education · Boze Geesten</p>
+      </div>
+      <img class="eok-shot" src="assets/img/bg-thumb.jpg" alt="" aria-hidden="true" width="1280" height="720">
+      <div class="eok-scroll">
+        <div class="eok-inner wrap">
+          <header class="bg-top">
+            <p class="mono eok-kicker"><span class="bg-air" aria-hidden="true"></span> <span data-nl="Podcast · te gast bij Michiel Lieuwma">Podcast · guest of Michiel Lieuwma</span></p>
+            <h2 class="eok-title" id="bg-title"><span class="w"><span>Het</span></span> <span class="w"><span>nieuwe</span></span> <span class="w"><span>muziek-examen</span></span> <span class="w"><span>leidt</span></span> <span class="w"><span>op</span></span> <span class="w"><span>tot</span></span> <span class="w"><span>activist</span></span></h2>
+            <p class="eok-lead" data-nl="Een gesprek van anderhalf uur over het nieuwe conceptexamenprogramma muziek voor het vwo. Leer je straks nog wel noten lezen, muziektheorie en een instrument bespelen? En wat komt ervoor in de plaats?">A ninety-minute conversation (in Dutch) about the new draft exam programme for music in Dutch pre-university education. Will students still learn to read music, music theory and an instrument? And what takes their place?</p>
+          </header>
+
+          <figure class="bg-video eok-target" data-yt-facade="bdM-DcQYGY4">
+            <img src="assets/img/bg-thumb.jpg" alt="Episode thumbnail: Jan Baars at the microphone, with the question 'Leer je nog wel noten lezen?'" data-nl-alt="Thumbnail van de aflevering: Jan Baars achter de microfoon, met de vraag 'Leer je nog wel noten lezen?'" width="1280" height="720">
+            <button class="bg-play" type="button" aria-label="Play the episode" data-nl-aria-label="Speel de aflevering af"><span aria-hidden="true"></span></button>
+            <p class="bg-fallback mono" hidden><span data-nl="De video speelt hier niet af.">The video won't play here.</span> <a href="https://www.youtube.com/watch?v=bdM-DcQYGY4" target="_blank" rel="noopener" data-nl="Kijk op YouTube ↗">Watch on YouTube ↗</a></p>
+          </figure>
+
+          <dl class="bg-facts">
+            <div class="bg-fact eok-rise"><dt data-nl="Host">Host</dt><dd>Michiel Lieuwma</dd></div>
+            <div class="bg-fact eok-rise"><dt data-nl="Gast">Guest</dt><dd>Jan Baars</dd></div>
+            <div class="bg-fact eok-rise"><dt data-nl="Online sinds">Online since</dt><dd data-nl="17 december 2026">17 December 2026</dd></div>
+            <div class="bg-fact eok-rise"><dt data-nl="Duur">Length</dt><dd>1:29:31</dd></div>
+          </dl>
+
+          <a class="bg-next eok-rise" href="https://ervarenofkunnen.nl" target="_blank" rel="noopener">
+            <span class="mono" data-nl="Verder lezen">Read on</span>
+            <strong>Ervaren of kunnen?</strong>
+            <span data-nl="Mijn uitleg van het nieuwe programma, voor iedereen die wil weten wat er verandert. ervarenofkunnen.nl ↗">My explainer of the new programme, for anyone who wants to know what changes (in Dutch). ervarenofkunnen.nl ↗</span>
+          </a>
+
+          <div class="eok-foot bg-foot">
+            <p class="mono eok-dates">Boze Geesten · Michiel Lieuwma</p>
+            <a class="eok-cta" href="https://www.youtube.com/watch?v=bdM-DcQYGY4" target="_blank" rel="noopener" data-nl="Kijk op YouTube &lt;span aria-hidden=&quot;true&quot;&gt;↗&lt;/span&gt;">Watch on YouTube <span aria-hidden="true">↗</span></a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Wat was dat ook alweer?: search prototype, paper + highlighter identity -->
+  <div class="eok-modal eok-modal--wwd" id="wwd-modal" role="dialog" aria-modal="true" aria-labelledby="wwd-title" data-rise hidden>
+    <div class="eok-scrim"></div>
+    <div class="eok-win">
+      <div class="eok-bar">
+        <button class="eok-back" type="button" data-nl="← Onderwijs">← Education</button>
+        <p class="mono eok-crumb" data-nl="Jan Baars · Onderwijs · Wat was dat ook alweer?">Jan Baars · Education · Wat was dat ook alweer?</p>
+      </div>
+      <div class="eok-scroll">
+        <div class="eok-inner wrap">
+          <header class="ww-top">
+            <p class="mono eok-kicker" data-nl="Prototype · zoeken in podcasts">Prototype · podcast search</p>
+            <h2 class="eok-title" id="wwd-title"><span class="w"><span>Wat</span></span> <span class="w"><span>was</span></span> <span class="w"><span>dat</span></span> <span class="w"><span>ook</span></span> <span class="w"><span><mark>alweer?</mark></span></span></h2>
+            <p class="eok-lead" data-nl="Je weet nog ongeveer wat iemand zei in een podcast, maar niet meer in welke aflevering. Typ wat je je herinnert en je komt uit bij het fragment zelf.">You roughly remember something someone said on a podcast, but not which episode. Type what you remember and you land on the moment itself.</p>
+          </header>
+
+          <div class="ww-demo eok-rise" aria-hidden="true">
+            <div class="ww-field"><span class="ww-glass"></span><span class="ww-typed" data-q-en="that bit about why we're afraid of snakes" data-q-nl="dat stuk over waarom we bang zijn voor slangen"></span><span class="ww-caret"></span></div>
+            <ol class="ww-results">
+              <li><span class="ww-play"></span><span class="ww-lines"><i style="--w:92%"></i><i style="--w:74%"><b></b></i></span><span class="ww-time mono">34:12</span></li>
+              <li><span class="ww-play"></span><span class="ww-lines"><i style="--w:80%"><b></b></i><i style="--w:58%"></i></span><span class="ww-time mono">1:02:47</span></li>
+              <li><span class="ww-play"></span><span class="ww-lines"><i style="--w:88%"></i><i style="--w:40%"><b></b></i></span><span class="ww-time mono">12:05</span></li>
+            </ol>
+          </div>
+
+          <div class="ww-steps">
+            <article class="ww-step eok-rise"><p class="mono">01</p><h3 data-nl="Alles uitgeschreven">Everything transcribed</h3><p data-nl="Het hele archief van NRC's podcast Onbehaarde Apen, aflevering voor aflevering omgezet in tekst.">The full archive of NRC's podcast Onbehaarde Apen, turned into text episode by episode.</p></article>
+            <article class="ww-step eok-rise"><p class="mono">02</p><h3 data-nl="Zoek op wat je nog weet">Search what you remember</h3><p data-nl="Je hoeft de precieze woorden niet te weten. Beschrijf het fragment zoals het in je hoofd zit.">You don't need the exact words. Describe the fragment the way it sits in your head.</p></article>
+            <article class="ww-step eok-rise"><p class="mono">03</p><h3 data-nl="Direct naar het moment">Straight to the moment</h3><p data-nl="Elke uitkomst heeft een playknop die start bij de eerste zin die je ziet. Filter op wie er aan tafel zat.">Every result has a play button that starts at the first sentence you see. Filter by who was at the table.</p></article>
+          </div>
+
+          <p class="ww-note eok-rise"><span class="ww-dot" aria-hidden="true"></span><span data-nl="&lt;b&gt;Even geduld.&lt;/b&gt; De demo draait op Hugging Face en moet eerst opstarten. Dat kan zo'n vijf minuten duren."><b>Be patient.</b> The demo runs on Hugging Face and has to wake up first. That can take about five minutes.</span></p>
+
+          <div class="eok-foot ww-foot">
+            <p class="mono eok-dates" data-nl="Gebouwd voor mezelf · enthousiast ontvangen door NRC">Built for myself · warmly received by NRC</p>
+            <a class="eok-cta" href="https://huggingface.co/spaces/IndyOak/DoorzoekOnbehaardeApen" target="_blank" rel="noopener" data-nl="Open de demo &lt;span aria-hidden=&quot;true&quot;&gt;↗&lt;/span&gt;">Open the demo <span aria-hidden="true">↗</span></a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
 </main>
 
 <div class="bigname" aria-hidden="true">BAARS</div>
@@ -406,12 +682,12 @@
 <footer class="contact" id="contact">
   <div class="wrap">
     <div class="contact-cta">
-      <p class="mono">Theatre · Co-writes · Licensing</p>
+      <p class="mono" data-nl="Theater · Co-writes · Licensing">Theatre · Co-writes · Licensing</p>
       <a class="pill pill--dark" href="mailto:baars.jan@gmail.com">baars.jan@gmail.com</a>
     </div>
     <div class="divider"><span>Jan Baars · NL</span></div>
     <nav class="foot-nav" aria-label="Sections">
-      <a href="#theatre">Theatre</a><a href="#songs">Songs</a><a href="#education">Education</a>
+      <a href="#theatre" data-nl="Theater">Theatre</a><a href="#songs">Songs</a><a href="#education" data-nl="Onderwijs">Education</a>
     </nav>
     <div class="socials">
       <a href="https://instagram.com/janbaarsmusic">Instagram</a>
@@ -419,11 +695,13 @@
     </div>
     <div class="legal mono">
       <span>© Jan Baars</span>
-      <a href="#top">Back to top ↑</a>
+      <a href="#top" data-nl="Terug naar boven ↑">Back to top ↑</a>
     </div>
   </div>
 </footer>
 
-<script src="assets/js/main.js?v=2" defer></script>
+<div class="soon-toast" id="soon-toast" role="status" aria-live="polite" hidden><span class="soon-tape" aria-hidden="true"></span><span class="soon-text"><b data-nl="In aanbouw">Under construction</b> <span data-nl="Hier wordt nog aan gewerkt. Kom snel terug.">Still being built. Check back soon.</span></span></div>
+
+<script src="assets/js/main.js?v=22" defer></script>
 </body>
 </html>
