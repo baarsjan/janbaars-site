@@ -628,16 +628,21 @@ Array.prototype.forEach.call(document.querySelectorAll(".yt-bg[data-yt]"), funct
       });
       bg.appendChild(frame);
     }
-    bg.classList.remove("is-playing");
+    bg.classList.remove("is-playing"); lastT = null;
     frame.src = src;
   };
-  var playable = false;
+  var playable = false, lastT = null;
   window.addEventListener("message", function (e) {
     if (!frame || e.source !== frame.contentWindow || !/^https:\/\/www\.youtube(-nocookie)?\.com$/.test(e.origin)) return;
     var d; try { d = typeof e.data === "string" ? JSON.parse(e.data) : e.data; } catch (err) { return; }
     if (!d) return;
-    if (d.event === "onReady" || d.event === "initialDelivery") { playable = true; clearInterval(timer); }
+    if (d.event === "onReady" || d.event === "initialDelivery") {
+      playable = true; clearInterval(timer);
+      if (mode === "bg" && inView) cmd("playVideo"); // nudge autoplay in browsers that held it back
+    }
     var st = d.event === "onStateChange" ? d.info : (d.info && d.info.playerState);
+    var ct = d.info && typeof d.info.currentTime === "number" ? d.info.currentTime : null;
+    if (st == null && ct != null) { if (lastT != null && ct > lastT) st = 1; lastT = ct; }
     if (st === 1 && !bg.classList.contains("is-playing")) {
       playable = true;
       setTimeout(function () { bg.classList.add("is-playing"); }, 400);
